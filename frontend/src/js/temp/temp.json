@@ -1,0 +1,801 @@
+[
+  {
+    "id": 1775948197894,
+    "name": "Data Structure and Algorithm Patterns for LeetCode Interviews – Tutorial [Z_c4byLrNBU].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\Data Structure and Algorithm Patterns for LeetCode Interviews – Tutorial [Z_c4byLrNBU].webm",
+    "size": 126209922,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197895,
+    "name": "ES6 Tutorial： Learn Modern JavaScript in 1 Hour [NCwa_xi0Uuc].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\ES6 Tutorial： Learn Modern JavaScript in 1 Hour [NCwa_xi0Uuc].webm",
+    "size": 78801641,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197896,
+    "name": "GO-file-managment-goals-1d.mp4",
+    "path": "C:\\Users\\Public\\Videos\\2026\\GO-file-managment-goals-1d.mp4",
+    "size": 115228616,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197896,
+    "name": "GO-file-managment-taskbar-1f.mp4",
+    "path": "C:\\Users\\Public\\Videos\\2026\\GO-file-managment-taskbar-1f.mp4",
+    "size": 248164627,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197897,
+    "name": "GO-file-mgmt-working-with-folders-1h.mp4",
+    "path": "C:\\Users\\Public\\Videos\\2026\\GO-file-mgmt-working-with-folders-1h.mp4",
+    "size": 619190664,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197897,
+    "name": "Intro to Backend Web Development – Node.js & Express Tutorial for Beginners [KOutPbKc9UM].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\Intro to Backend Web Development – Node.js & Express Tutorial for Beginners [KOutPbKc9UM].webm",
+    "size": 274893757,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197897,
+    "name": "Learn React JS - Full Beginner’s Tutorial & Practice Projects [x4rFhThSX04].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\Learn React JS - Full Beginner’s Tutorial & Practice Projects [x4rFhThSX04].webm",  
+    "size": 1984960937,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197898,
+    "name": "Material UI (MUI) Complete Course： Master React’s Most Popular UI Library [XQVcsGbMBCM].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\Material UI (MUI) Complete Course： Master React’s Most Popular UI Library [XQVcsGbMBCM].webm",
+    "size": 595758053,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197898,
+    "name": "MERN Stack Tutorial for Beginners with Deployment – 2025 [F9gB5b4jgOI].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\MERN Stack Tutorial for Beginners with Deployment – 2025 [F9gB5b4jgOI].webm",       
+    "size": 568454172,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197899,
+    "name": "Node JS Full Course 2024 ｜ Complete Backend Development Course ｜ Part 1 [MIJt9H69QVc].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\Node JS Full Course 2024 ｜ Complete Backend Development Course ｜ Part 1 [MIJt9H69QVc].webm",
+    "size": 1455758017,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197899,
+    "name": "Node JS Tutorial For Beginners 2025 ｜ Node JS Backend Tutorials Step by Step With Example [yGl3f0xTl_0].webm",      
+    "path": "C:\\Users\\Public\\Videos\\2026\\Node JS Tutorial For Beginners 2025 ｜ Node JS Backend Tutorials Step by Step With Example [yGl3f0xTl_0].webm",
+    "size": 452100957,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197899,
+    "name": "Node.js Crash Course [32M1al-Y6Ag].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\Node.js Crash Course [32M1al-Y6Ag].webm",
+    "size": 272164393,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197900,
+    "name": "Node.js Crash Course [fBNz5xF-Kx4].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\Node.js Crash Course [fBNz5xF-Kx4].webm",
+    "size": 174807865,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197900,
+    "name": "React Tutorial for Beginners [SqcY0GlETPk].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\React Tutorial for Beginners [SqcY0GlETPk].webm",
+    "size": 184210986,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197901,
+    "name": "React Tutorial Full Course - Beginner to Pro (React 19, 2025) [TtPXvEcE11E].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\React Tutorial Full Course - Beginner to Pro (React 19, 2025) [TtPXvEcE11E].webm",  
+    "size": 7067050494,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197901,
+    "name": "Tailwind CSS v4 Full Course 2025 ｜ Master Tailwind in One Hour [6biMWgD6_JY].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\Tailwind CSS v4 Full Course 2025 ｜ Master Tailwind in One Hour [6biMWgD6_JY].webm",    "size": 125373973,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197901,
+    "name": "The TypeScript Course for JS Devs [K01hLNDdqg4].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\The TypeScript Course for JS Devs [K01hLNDdqg4].webm",
+    "size": 1712908458,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197902,
+    "name": "TypeScript Full Course 2026 ｜ Learn TypeScript in One Video [W3G4DuchKFY].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\TypeScript Full Course 2026 ｜ Learn TypeScript in One Video [W3G4DuchKFY].webm",   
+    "size": 1258775618,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197902,
+    "name": "TypeScript in React - COMPLETE Tutorial (Crash Course) [TPACABQTHvM].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\TypeScript in React - COMPLETE Tutorial (Crash Course) [TPACABQTHvM].webm",
+    "size": 147926209,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  },
+  {
+    "id": 1775948197903,
+    "name": "Vite Crash Course – Frontend Build Tool [do62-z3z6FM].webm",
+    "path": "C:\\Users\\Public\\Videos\\2026\\Vite Crash Course – Frontend Build Tool [do62-z3z6FM].webm",
+    "size": 106575393,
+    "file": "VIDEOFILE",
+    "length": "00:00:00",
+    "date": "2025",
+    "authors": [
+      "XYZ"
+    ],
+    "needApps": false,
+    "apps": [
+      {
+        "name": "APPNAME",
+        "videoVersion": "8.8.8",
+        "versionAvailable": false,
+        "ourVersion": "5.5.5",
+        "isCompatible": true
+      }
+    ],
+    "needModules": true,
+    "modules": [
+      {
+        "name": "MODULE",
+        "videoVersion": "9.8.7",
+        "versionAvailable": true
+      }
+    ],
+    "rating": 0,
+    "chapters": [
+      {
+        "title": "Introduction",
+        "time": "00:00:00"
+      }
+    ],
+    "keywords": [
+      "javascript"
+    ]
+  }
+]

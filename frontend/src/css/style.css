@@ -1,0 +1,146 @@
+  /* body {
+    background-color: rgb(34,34,34);
+  } */
+
+  .toolbar {
+    background-color: rgb(33, 37, 41)!important;
+  }
+  .setChapter {
+    height: 35% !important
+  }
+  .pointer {
+    cursor: pointer !important;
+  }
+  .fs-tiny {
+    font-size: 0.875em !important;
+  }
+  /* .col-8dot5 {
+    flex: 0 0 auto;
+    width: 69.33333333%;
+  } */
+  .col-x {
+    flex: 0 0 auto;
+    width: 98vw;
+  }
+  .col-ls {
+    flex: 0 0 auto;
+    width: 68vw;
+  }
+  .col-rs {
+    flex: 0 0 auto;
+    width: 29.5vw;
+  }
+  .col-sm-9-5 {
+    flex: 0 0 auto;
+    width: 80.33333333%;
+  }
+  .col-9-1 {
+    flex: 0 0 auto;
+    width: 90.333333%;
+  }
+  .col-24dot2 {
+    flex: 0 0 auto;
+    width: 24.2%;
+  }
+
+  .w-1 {
+    width: 1% !important;
+  }
+
+  .w-2 {
+    width: 2% !important;
+  }
+
+  .w-3 {
+    width: 3% !important;
+  }
+
+  .w-4 {
+    width: 4% !important;
+  }
+
+  .w-5 {
+    width: 5% !important;
+  }
+
+  .w-6 {
+    width: 6% !important;
+  }
+
+  .w-7 {
+    width: 7% !important;
+  }
+
+  .w-8 {
+    width: 8% !important;
+  }
+
+  .w-9 {
+    width: 9% !important;
+  }
+
+  .w-10 {
+    width: 10% !important;
+  }
+
+  .w-15 {
+    width: 15% !important;
+  }
+
+  .w-20 {
+    width: 20% !important;
+  }
+
+  .w-30 {
+    width: 30% !important;
+  }
+
+  .w-35 {
+    width: 35% !important;
+  }
+
+  .w-40 {
+    width: 40% !important;
+  }
+
+  .w-60 {
+    width: 60% !important;
+  }
+
+  .w-70 {
+    width: 70% !important;
+  }
+
+  .w-80 {
+    width: 80% !important;
+  }
+
+  .w-90 {
+    width: 90% !important;
+  }
+
+  .vh-custom {
+    height: 78.2vh !important;
+  }
+
+  .py-dot15 {
+    padding-top: 0.15rem !important;
+    padding-bottom: 0.15rem !important;
+  }
+
+  .maxHeight {
+    max-height: 33.8068px;
+  }
+
+  .text-cyan {
+    color: rgba(0,255,255, 0.75) !important;
+  }
+  
+
+  /* .bookmark-magnify {
+    transition: transform 0.2s ease-in-out!important; 
+  }
+
+  .bookmark-magnify:hover {
+    transform: scale(2.3)!important;
+  } */
