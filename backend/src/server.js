@@ -1,7 +1,7 @@
 import express from 'express';
 import path from 'path';
 import videosRoutes from './routes/videoRoutes.js';
-import connectDB from './config/db.js';
+import {connectDB, closeDB} from './config/db.js';
 import connectMasterDB from './config/dbMaster.js';
 import dotenv from 'dotenv';
 
