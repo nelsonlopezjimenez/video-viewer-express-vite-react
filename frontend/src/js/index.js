@@ -4,7 +4,7 @@
 // Path to the backup file
 const path = '../../data';
 
-let userVideoData, videosData, showHiddenVideos, maxWatched=15;
+let userVideoData, videosData, showDeprecatedVideos, maxWatched=15;
 const addAppModClose = document.querySelectorAll(
   '[id="btnCancelAddAppMod1"], [id="btnCancelAddAppMod2"]'
 );
@@ -74,7 +74,7 @@ const inpAuthors = document.getElementById("inpAuthors");
 const inpAppsRequired = document.getElementById("inpAppsRequired");
 const inpModsRequired = document.getElementById("inpModsRequired");
 const inpSearch = document.getElementById("inpSearch");
-const inpShowHiddenVideos = document.getElementById("inpShowHiddenVideos");
+const inpShowDeprecatedVideos = document.getElementById("inpShowDeprecatedVideos");
 const inpShowVideo = document.getElementById("inpShowVideo");
 const inpRating = document.getElementById("inpRating");
 
@@ -193,9 +193,9 @@ inpSearch.addEventListener("keyup", function () {
     buildSelect(val);
 }
 });
-inpShowHiddenVideos.addEventListener("click", function () {
-  const checked = dqi("inpShowHiddenVideos").checked;
-  showHiddenVideos ? true : false;
+inpShowDeprecatedVideos.addEventListener("click", function () {
+  const checked = dqi("inpShowDeprecatedVideos").checked;
+  showDeprecatedVideos ? true : false;
 });
 inpModsRequired.addEventListener("click", function () {
   const checked = dqi("inpModsRequired").checked;
@@ -1119,7 +1119,7 @@ let initialVideosData = {
       mongo_uri: "mongodb://192.168.1.29:27017/videosMasterDb",
     },
     app: {
-      showHiddenVideos: true,
+      showDeprecatedVideos: true,
     },
   },
 };
@@ -1268,7 +1268,7 @@ function buildSelect(str) {
   );
   for (const vid of videosData.current) {
     if (!str || str === "All") {
-      if (videosData.settings.app.showHiddenVideos) {
+      if (videosData.settings.app.showDeprecatedVideos) {
         $(`#selVideo`).append(
           `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
         );
@@ -1278,7 +1278,7 @@ function buildSelect(str) {
         );
       }
     } else {
-      if (showHiddenVideos) {
+      if (showDeprecatedVideos) {
         if (findVideoWords(vid, str) == true) {
           $(`#selVideo`).append(
             `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
@@ -1488,8 +1488,8 @@ function editSettings() {
       action: "get",
     });
   }
-  document.querySelector("#inpShowHiddenVideos").checked =
-    videosData.settings.app.showHiddenVideos;
+  document.querySelector("#inpShowDeprecatedVideos").checked =
+    videosData.settings.app.showDeprecatedVideos;
 }
 function filenameTitle(title) {
   if (title.includes("[")) {
@@ -1937,10 +1937,10 @@ function submitSettings() {
       action: "get",
     });
   }
-  videosData.settings.app.showHiddenVideos = document.querySelector(
-    "#inpShowHiddenVideos"
+  videosData.settings.app.showDeprecatedVideos = document.querySelector(
+    "#inpShowDeprecatedVideos"
   ).checked;
-  showHiddenVideos = videosData.settings.app.showHiddenVideos;
+  showDeprecatedVideos = videosData.settings.app.showDeprecatedVideos;
   LocalStorageMod({
     name: "videos",
     action: "set",
@@ -1964,7 +1964,7 @@ function init() {
     action: "get",
     data: initialUserVideoData,
   });
-  showHiddenVideos = videosData.settings.app.showHiddenVideos;
+  showDeprecatedVideos = videosData.settings.app.showDeprecatedVideos;
   buildSelect();
   buildWatchedMenu();
 }
