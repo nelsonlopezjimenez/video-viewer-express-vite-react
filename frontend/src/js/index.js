@@ -251,7 +251,7 @@ let initialVideosData = {
       length: "01:15:02",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -276,7 +276,7 @@ let initialVideosData = {
       length: "00:50:04",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -326,7 +326,7 @@ let initialVideosData = {
       length: "00:01:50",
       date: "",
       authors: [""],
-      showVideo: false,
+      deprecated: false,
       needApps: false,
       apps: [
         {
@@ -358,7 +358,7 @@ let initialVideosData = {
       length: "00:04:09",
       date: "",
       authors: [""],
-      showVideo: false,
+      deprecated: false,
       needApps: false,
       apps: [],
       needModules: false,
@@ -383,7 +383,7 @@ let initialVideosData = {
       length: "00:10:39",
       date: "",
       authors: [""],
-      showVideo: false,
+      deprecated: false,
       needApps: false,
       apps: [],
       needModules: false,
@@ -408,7 +408,7 @@ let initialVideosData = {
       length: "02:26:21",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -433,7 +433,7 @@ let initialVideosData = {
       length: "15:40:53",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -458,7 +458,7 @@ let initialVideosData = {
       length: "01:26:01",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -488,7 +488,7 @@ let initialVideosData = {
       length: "03:34:54",
       date: "2025",
       authors: ["freecodecamp.org"],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: true,
@@ -637,7 +637,7 @@ let initialVideosData = {
       length: "11:06:04",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -662,7 +662,7 @@ let initialVideosData = {
       length: "02:34:50",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -687,7 +687,7 @@ let initialVideosData = {
       length: "02:06:34",
       date: "2024",
       authors: ["@traversymedia"],
-      showVideo: true,
+      deprecated: true,
       needApps: true,
       apps: [
         {
@@ -721,7 +721,7 @@ let initialVideosData = {
       length: "01:30:07",
       date: "unknown",
       authors: ["@traversymedia"],
-      showVideo: true,
+      deprecated: true,
       needApps: true,
       apps: [
         {
@@ -755,7 +755,7 @@ let initialVideosData = {
       length: "01:20:03",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -780,7 +780,7 @@ let initialVideosData = {
       length: "11:32:03",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -805,7 +805,7 @@ let initialVideosData = {
       length: "00:54:20",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -845,7 +845,7 @@ let initialVideosData = {
       length: "04:24:18",
       date: "unknown",
       authors: ["Boot.Dev", "Web Dev Simplified"],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: true,
@@ -877,7 +877,7 @@ let initialVideosData = {
       length: "05:30:04",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -902,7 +902,7 @@ let initialVideosData = {
       length: "00:53:21",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -927,7 +927,7 @@ let initialVideosData = {
       length: "00:40:14",
       date: "",
       authors: [""],
-      showVideo: true,
+      deprecated: true,
       needApps: false,
       apps: [],
       needModules: false,
@@ -957,7 +957,7 @@ let initialVideosData = {
       modules: [],
       rating: 0,
       notes: "",
-      showVideo: true,
+      deprecated: true,
       chapters: [
         {
           id: 1776975571855,
@@ -983,7 +983,7 @@ let initialVideosData = {
       modules: [],
       rating: 0,
       notes: "",
-      showVideo: true,
+      deprecated: true,
       chapters: [
         {
           id: 1776975571857,
@@ -1009,7 +1009,7 @@ let initialVideosData = {
       modules: [],
       rating: 0,
       notes: "",
-      showVideo: true,
+      deprecated: true,
       chapters: [
         {
           id: 1776975571859,
@@ -1035,7 +1035,7 @@ let initialVideosData = {
       modules: [],
       rating: 0,
       notes: "",
-      showVideo: true,
+      deprecated: true,
       chapters: [
         {
           id: 1776975571861,
@@ -1061,7 +1061,7 @@ let initialVideosData = {
       modules: [],
       rating: 0,
       notes: "",
-      showVideo: true,
+      deprecated: true,
       chapters: [
         {
           id: 17769755718563,
@@ -1087,7 +1087,7 @@ let initialVideosData = {
       modules: [],
       rating: 0,
       notes: "",
-      showVideo: true,
+      deprecated: true,
       chapters: [
         {
           id: 1776975571865,
@@ -1272,7 +1272,7 @@ function buildSelect(str) {
         $(`#selVideo`).append(
           `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
         );
-      } else if (vid.showVideo) {
+      } else if (vid.deprecated) {
         $(`#selVideo`).append(
           `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
         );
@@ -1284,7 +1284,7 @@ function buildSelect(str) {
             `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
           );
         }
-      } else if (vid.showVideo) {
+      } else if (vid.deprecated) {
         if (findVideoWords(vid, str) == true) {
           $(`#selVideo`).append(
             `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
@@ -1430,7 +1430,7 @@ function editVideoData(id) {
   $(`#divEditVideoTitle`).text(video.file);
 
   $(`#inpDesc`).attr("value", video.description);
-  if (video.showVideo === true) {
+  if (video.deprecated === true) {
     document.querySelector("#inpShowVideo").checked = true;
   } else {
     document.querySelector("#inpShowVideo").checked = false;
@@ -1829,7 +1829,7 @@ function setUrl(path){
 }
 function setVideoData(video) {
   const idx = _.findIndex(videosData.current, { id: video.id });
-  video.showVideo = dqi(`inpShowVideo`).checked;
+  video.deprecated = dqi(`inpShowVideo`).checked;
   video.description = dqi(`inpDesc`).value;
   video.date = dqi(`inpDate`).value;
   const keywords = dqi(`inpKeywords`).value;
