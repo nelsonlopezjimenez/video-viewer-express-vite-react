@@ -29,7 +29,7 @@ async function populateDatabase(data) {
       console.log(`Inserted video: ${video.file}`);
     }
 
-    // Also insert request data
+    // // Also insert request data
     // for (const request of data.requests) {
     //   const newRequest = new Video(request);
     //   await newRequest.save();
