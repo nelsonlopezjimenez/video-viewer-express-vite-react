@@ -49,5 +49,5 @@ function lsOps(item, path) {
 }
 
 // Run the backup
-// lsOps('videos', 'videos');
+lsOps('videos', 'videos');
 // lsOps('videos', 'userVideoData');

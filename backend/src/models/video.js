@@ -2,6 +2,11 @@ import mongoose from "mongoose";
 
 const VideoSchema = new mongoose.Schema(
   {
+    id: {
+      type: Date,
+      default: Date.now(),
+      required: true,
+    },
     apps: {
       type: Array,
       default:[],
@@ -87,7 +92,7 @@ const VideoSchema = new mongoose.Schema(
       default: 0,
       required: true,
     },
-    showVideo: {
+    deprecated: {
       type: Boolean,
       default: true,
       required: true,
