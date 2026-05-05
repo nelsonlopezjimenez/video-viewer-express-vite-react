@@ -28,6 +28,23 @@ app.use((req, res, next) => {
 });
 
 // Start the server
-app.listen(PORT, () => {
+const server = app.listen(PORT, () => {
   console.log(`Server listening at http://localhost:${PORT}`);
+  // Create event listeners listening for process signals
+  process.on('SIGINT', closeServer);
+  process.on('SIGTERM', closeServer);
+  process.on('SIGKILL', closeServer);
+
 });
+
+// Call the close method on server and disconnect from MongoDB
+const closeServer = () => {
+  console.log('Gracefully shutting down the Video Viewer server');
+  try{
+    closeDB();
+    server.close();
+    
+  } catch (e) {
+    console.log(e);
+  }
+}
