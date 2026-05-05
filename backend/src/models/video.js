@@ -55,6 +55,11 @@ const VideoSchema = new mongoose.Schema(
       default: Date.now(),
       required: true,
     },
+    deprecated: {
+      type: Boolean,
+      default: true,
+      required: true,
+    },
     keywords: {
       type: Array,
       required: true,
@@ -90,11 +95,6 @@ const VideoSchema = new mongoose.Schema(
     rating: {
       type: Number,
       default: 0,
-      required: true,
-    },
-    deprecated: {
-      type: Boolean,
-      default: true,
       required: true,
     },
     size: {

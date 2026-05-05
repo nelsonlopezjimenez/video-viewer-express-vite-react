@@ -1,12 +1,16 @@
 import mongoose from "mongoose";
 import fs from 'fs';
-import path from 'path';
+// import path from 'path';
 import Video from '../models/video.js';
+// import dotenv from 'dotenv';
 
 // Connect to MongoDB
-mongoose.connect('mongodb://localhost:27017/videosMasterDb');
-
-console.log("Connected to MongoDB");
+try {
+  mongoose.connect('mongodb://192.168.1.29:3010/videosMasterDb'); 
+  console.log("Connected to MongoDB");
+} catch (error) {
+  console.log("Could not connect to MongoDB");
+}
 
 // Load the video data from the JSON file
 const videosData = JSON.parse(fs.readFileSync('../data/videosData.json', 'utf8'));
