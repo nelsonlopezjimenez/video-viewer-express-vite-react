@@ -2,6 +2,7 @@ import express from 'express';
 import path from 'path';
 import videosRoutes from './routes/videoRoutes.js';
 import connectDB from './config/db.js';
+import connectMasterDB from './config/dbMaster.js';
 import dotenv from 'dotenv';
 
 dotenv.config()
@@ -9,6 +10,7 @@ dotenv.config()
 const app = express();
 const PORT = process.env.PORT || 3212
 
+// connectMasterDB();
 connectDB();
 
 // middleware
