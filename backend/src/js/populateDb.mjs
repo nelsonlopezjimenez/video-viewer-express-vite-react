@@ -6,7 +6,9 @@ import Video from '../models/video.js';
 
 // Connect to MongoDB
 try {
-  mongoose.connect('mongodb://192.168.1.29:3010/videosMasterDb'); 
+  // mongoose.connect('mongodb://192.168.1.29:3010/videosMasterDb'); 
+  // mongoose.connect('mongodb://localHost:27017/videosMasterDb'); 
+  mongoose.connect('mongodb://localhost:27017/videosLocalDb');
   console.log("Connected to MongoDB");
 } catch (error) {
   console.log("Could not connect to MongoDB");

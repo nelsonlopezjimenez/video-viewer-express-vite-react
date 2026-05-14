@@ -4,10 +4,15 @@
 // Path to the backup file
 const path = '../../data';
 
-let userVideoData, videosData, showDeprecatedVideos, maxWatched=15;
+let maxWatched=15, powerUser=false, showDeprecatedVideos, userVideoData, videosData;
 const addAppModClose = document.querySelectorAll(
   '[id="btnCancelAddAppMod1"], [id="btnCancelAddAppMod2"]'
 );
+
+document.addEventListener('DOMContentLoaded', function() {
+  console.log('DOM fully loaded!');
+  init();
+});
 
 // Apps dropdown eventListeners
 document.getElementById("btnAll").addEventListener("click", async () => {
@@ -83,11 +88,10 @@ const spanAddMod = document.getElementById("spanAddMod");
 const spanRatingValue = document.getElementById("spanRatingValue");
 
 const videoEl = document.getElementById("video");
-videoEl.addEventListener('play', function() {
-  addVideo2Watched();
-  // console.log(`videoEl.currentTime: ${videoEl.currentTime}`); // Current playback time
-});
+const videoSrc = document.getElementById("sourceVideo");
+
 const selVideo = document.getElementById("selVideo");
+
 const dqi = (id) => {
   return document.querySelector(`#${id}`);
 };
@@ -216,6 +220,11 @@ spanAddMod.addEventListener("click", function () {
   addAppMod(id, "mod");
 });
 selVideo.addEventListener("change", function () {
+  if(videoEl.currentSrc !== '') {
+    let src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+    let time = formatTime(videoEl.currentTime);
+    console.log(`Video ${src} stopped at: ${time}.`);
+  }
   const selectedOption = this.options[this.selectedIndex];
   const id = selectedOption.value;
   loadVideo(Number(id));
@@ -1113,12 +1122,13 @@ let initialVideosData = {
   ],
   settings: {
     localMongoDbVideos: {
-      mongo_uri: "mongodb://localhost:27017/videosDb",
+      mongo_uri: "mongodb://localhost:27017/videosLocalDb",
     },
     serverMongoDbVideos: {
-      mongo_uri: "mongodb://192.168.1.29:27017/videosMasterDb",
+      mongo_uri: "mongodb://192.168.1.29:3010/videosMasterDb",
     },
     app: {
+      caReviewers: ['s385895'],
       showDeprecatedVideos: true,
     },
   },
@@ -1175,12 +1185,6 @@ function addChapter() {
   const formattedTime = formatTime(timestamp);
   btnSubmitChapter.setAttribute("data-video-action", "add");
   document.querySelector(`#inpVideoTime`).value = formattedTime;
-  // let videos = LocalStorageMod({
-  //   name: "videos",
-  //   action: "get",
-  //   data: videosData,
-  // });
-  // videos.current = _.sortBy(videos.current, "file");
   document.querySelector("#inpVideoChapter").focus();
 }
 function addKeyValue2VideosData(arr, key, value) {
@@ -1299,7 +1303,7 @@ function buildWatchedMenu() {
   $(`#ulRecentlyWatched`).empty();
   let watched = userVideoData.watched;
   $(`#ulRecentlyWatched`).append(`<li><div class="dropdown-header py-1 small">Recently Watched</div></li>`);
-  for(i=watched.length-1;i>=0;i--) {
+  for(let i=watched.length-1;i>=0;i--) {
     const video = getVideoData(Number(watched[i]));
     const title = filenameTitle(video.file);
     const html = [
@@ -1365,7 +1369,7 @@ function deleteWatchedItems(op, range) {
       userVideoData.watched.shift();
     }
   }
-  console.log(userVideoData.watched)
+  // console.log(userVideoData.watched);
   LocalStorageMod({
     name: "userVideoData",
     action: "set",
@@ -1423,7 +1427,7 @@ function editVideoData(id) {
   video.needApps = video.apps.length === 0 ? false : true;
   video.needModules = video.modules.length === 0 ? false : true;
   const videoLength = formatTime(videoEl.duration);
-  if (video.length === "" || video.length.includes("NaN")) {
+  if (video.length === "" || video.length === "00:00:00" || video.length.includes("NaN")) {
     video.length = videoLength;
     setVideoData(video);
   }
@@ -1612,19 +1616,18 @@ function loadChapters(video) {
       }
     }
     const chapLink = [
-      `  <div id="divChapterRow-${chapter.id}" class="row">`,
-      `    <div class="col-sm-10 px-0">`,
-      `      <div id="divChapterText-${chapter.id}" class="list-group-item border-0 py-0 bg-transparent text-secondary pe-0 small"`,
+      `  <div id="divChapterRow-${chapter.id}" class="row g-0">`,
+      `    <div class="col-sm-10dot5 px-0">`,
+      `      <div id="divChapterText-${chapter.id}" class="list-group-item border-0 py-0 px-1 bg-transparent text-secondary pe-0 small"`,
       `        style="cursor:pointer;" onclick="seekToTime('${chapter.time}')"><span class="bi ${chapIcon} me-1 ${chapIconColor} fs-6"></span>${chapter.title} - ${chapter.time}`,
       `      </div>`,
       `    </div>`,
-      `    <div class="col-sm-2 d-inline-flex">`,
+      `    <div class="col-sm-1 d-inline-flex">`,
       `      <div class="list-group-item border-0 py-0 bg-transparent text-secondary bi bi-pencil-square small px-0 me-2 pointer"`,
       `         data-bs-toggle="offcanvas" data-bs-target="#setChapter" onclick="editChapter(${video.id},${chapter.id})"></div>`,
       `      <div class="list-group-item border-0 py-0 bg-transparent text-secondary bi bi-x-circle small px-0 pointer"`,
-      `        onclick="deleteChapter(${video.id},${chapter.id})"></div>`,
-      `    <div>`,
-      `  </div>`,
+      `        onclick="deleteChapter(${video.id},${chapter.id})">`,
+      `      <div>`
     ].join("");
     $("#divVideoChapters").append(chapLink);
   }
@@ -1637,7 +1640,7 @@ function loadVideo(id) {
   let srcArr=srcPath.split('\\');
   srcArr=srcArr.slice(srcArr.indexOf('Videos')+1);
   let str='';
-  for(i=0;i<srcArr.length;i++){
+  for(let i=0;i<srcArr.length;i++){
     str+=`/${srcArr[i]}`;
   }
   const src = `http://localhost:3210/videos${str}`;
@@ -1973,7 +1976,7 @@ function setIcons() {
     for (const chapter of video.chapters) {
       if (chapter.icon.includes("bi bi-")) {
         const newIcon = chapter.icon.replace("bi ", "");
-        console.log(`${chapter.icon} to ${newIcon}`);
+        // console.log(`${chapter.icon} to ${newIcon}`);
         chapter.icon = newIcon;
       }
     }
@@ -1981,37 +1984,94 @@ function setIcons() {
   localStorage.setItem("videos", JSON.stringify(videosData));
 }
 
+// videoEl.addEventListener('play', () => {
+//   addVideo2Watched();
+//   currentTime = formatTime(videoEl.currentTime);
+//   const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//   console.log(`Video ${src} started. Current time: ${currentTime}`);
+// });
+
+// videoEl.addEventListener('pause', () => {
+//   currentTime = formatTime(videoEl.currentTime);
+//   const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//   console.log(`Video ${src} paused. Current time: ${currentTime}`);
+// });
+
+// videoEl.addEventListener('playing', () => {
+//   // This event fires when the video starts playing, even if it was already paused
+//   currentTime = formatTime(videoEl.currentTime);
+//   const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//   console.log(`Video ${src} started playing. Current time: ${currentTime}`);
+// });
+
+// videoEl.addEventListener('ended', () => {
+//   currentTime = formatTime(videoEl.currentTime);
+//   const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//   console.log(`Video ${src} ended. Current time: ${currentTime}`);
+// });
+
+// videoEl.addEventListener('volumechange', () => {
+//   currentTime = formatTime(videoEl.currentTime);
+//   const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//   console.log(`Video  ${src} volume changed. Current time: ${currentTime}`);
+// });
+
+// videoEl.addEventListener('resize', () => {
+//     currentTime = formatTime(videoEl.currentTime);
+//     const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//     console.log(`Video ${src} resized. Current time: ${currentTime}`);
+// });
+
+// function monitorVideoTime(videoElement) {
+//   let currentTime = 0; // Initialize currentTime
+
+//   // Add event listeners to handle video changes
+//   videoElement.addEventListener('pause', () => {
+//     currentTime = videoElement.currentTime;
+//     const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//     console.log(`Video ${src} paused. Current time: ${currentTime}`);
+//   });
+
+//   videoElement.addEventListener('play', () => {
+//     addVideo2Watched();
+//     currentTime = videoElement.currentTime;
+//     const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//     console.log(`Video ${src} started. Current time: ${currentTime}`);
+//   });
+
+//   videoElement.addEventListener('playing', () => {
+//     // This event fires when the video starts playing, even if it was already paused
+//     currentTime = videoElement.currentTime;
+//     const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//     console.log(`Video ${src} started playing. Current time: ${currentTime}`);
+//   });
 
 
+//   videoElement.addEventListener('ended', () => {
+//     currentTime = videoElement.currentTime;
+//     const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//     console.log(`Video ${src} ended. Current time: ${currentTime}`);
+//   });
 
-function readLocalStorageData(item) {
-  item=item.toString();
-  try {
-    const localStorageData = JSON.parse(localStorage.getItem(item));
-    return localStorageData;
-  } catch (error) {
-    console.error(`Error reading from localStorage.getItem(${item}):`, error);
-    return null; // Or handle the error appropriately
-  }
-}
+//   videoElement.addEventListener('volumechange', () => {
+//     currentTime = videoElement.currentTime;
+//     const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//     console.log(`Video  ${src} volume changed. Current time: ${currentTime}`);
+//   });
 
-// Function to write data to a file
-function writeToFile(data, filePath) {
-  try {
-    const jsonData = JSON.stringify(data, null, 2); // Use JSON.stringify with indentation for readability
-    fs.writeFileSync(`../../data/${filePath}.json`, jsonData);
-    console.log(`Backup saved to ../../data/${filePath}.json`);
-  } catch (error) {
-    console.error('Error writing to file:', error);
-  }
-}
+//   videoElement.addEventListener('resize', () => {
+//       currentTime = videoElement.currentTime;
+//       const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+//       console.log(`Video ${src} resized. Current time: ${currentTime}`);
+//   });
 
-function lsOps(item, path) {
-  const data = readLocalStorageData(item);
+//   // Optional: Add a function to get the current time whenever called
+//   videoElement.getVideoTime = () => {
+//       return currentTime;
+//   }
+// }
 
-  if (data) {
-    writeToFile(data, path);
-  } else {
-    console.log('No data found in localStorage under the key:', item);
-  }
-}
+// monitorVideoTime(videoEl, videoSrc);
+
+// // To get the current time at any point:
+// // console.log("Current Time:", myVideo.getVideoTime());

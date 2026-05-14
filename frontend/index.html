@@ -246,7 +246,7 @@
         <li id="liVideoTitle" class="nav-item ps-1 text-center pe-3"></li>
         <div id="divRating" class="navbar-nav me-auto mb-lg-0 flex-row"></div>
       </div>
-      <video id="video" class="" width="98%" height="auto" controls>
+      <video id="video" class="" width="100%" height="auto" controls>
         <source id="sourceVideo" src="" type="video/webm">
         Your browser does not support the video tag.
       </video>
@@ -281,7 +281,7 @@
         <hr class="m-1">
       </div>
       <h6 class="ms-1">Chapters</h6>
-      <div id="divVideoChapters" class="list-group list-group-flush bg-transparent vh-custom py-0"></div>
+      <div id="divVideoChapters" class="list-group list-group-flush bg-transparent vh-custom py-0 overflow-y-auto"></div>
     </div>
     <!-- settings modal -->
     <div class="modal fade" id="divModalSettings" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
@@ -293,9 +293,17 @@
             <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
           </div>
           <div class="modal-body">
-            <div class="form-check form-switch">
+            <div class="form-check form-switch mb-3">
               <input class="form-check-input" type="checkbox" role="switch" id="inpShowDeprecatedVideos">
-              <label class="form-check-label" for="inpShowDeprecatedVideos">Show Deprecated Videos</label>
+              <label class="form-check-label" for="inpShowDeprecatedVideos"> Show Deprecated Videos</label>
+            </div>
+            <div class="d-inline-flex w-50">
+              <select class="form-select form-select-sm my-0 py-0 w-40" id="selBookmarkView">
+                <option class="" value="all">All</option>
+                <option class="" value="default">Default</option>
+                <option class="" value="user">User</option>
+              </select>
+              <label for="selBookmarkView" class="ms-2">Bookmarks Shown</label>
             </div>
           </div>
           <div class="modal-footer">
@@ -310,6 +318,10 @@
       aria-labelledby="h5VideoTitle">
       <div class="offcanvas-header py-1">
         <div id="h5SetChpter" class="offcanvas-title fs-6">Set Chapter</div>
+        <div class="form-check form-switch ms-5 my-1 w-15 d-none">
+          <input class="form-check-input" type="checkbox" role="switch" id="inpDefaultChapter">
+          <label class="form-check-label" for="inpDefaultChapter">Default Chapter</label>
+        </div>
         <button type="button" class="btn-close" tabindex="-1" data-bs-dismiss="offcanvas" aria-label="Close"></button>
       </div>
       <div class="offcanvas-body py-1">
@@ -536,6 +548,9 @@
       </div>
     </div>
   </div>
+
+  <!-- <div id="app"></div>
+  <button id="counter" type="button"></button> -->
   <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.js"></script>
   <script src="./src/js/moment.js"></script>
   <script src="./src/js/jquery.js"></script>
@@ -543,7 +558,7 @@
   <script src="./src/js/index.js"></script>
   <!-- <script type="module" src="./src/js/index.js"></script> -->
   <!-- <script type="module" src="/src/main.js"></script> -->
-  <script>window.onload = init;</script>
+  <!-- <script>window.onload = init;</script> -->
 </body>
 
 </html>

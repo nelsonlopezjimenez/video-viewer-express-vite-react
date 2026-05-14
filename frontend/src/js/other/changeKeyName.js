@@ -1,11 +1,5 @@
 import _ from 'lodash';
 
-// Assuming videosData.current is an array of objects like this:
-// [
-//   { title: 'Video 1', showHidden: true },
-//   { title: 'Video 2', showHidden: false }
-// ]
-
 // Function to rename keys
 function renameShowHiddenToDeprecated(videosData) {
   // Use lodash's map to iterate over the array and modify each object

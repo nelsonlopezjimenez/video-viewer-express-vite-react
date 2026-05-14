@@ -31,7 +31,7 @@ app.use((req, res, next) => {
 
 // Start the server
 const server = app.listen(PORT, () => {
-  console.log(`Server listening at http://localhost:${PORT}`);
+  console.log(`Backend Server listening at http://localhost:${PORT}`);
   // Create event listeners listening for process signals
   process.on('SIGINT', closeServer);
   process.on('SIGTERM', closeServer);

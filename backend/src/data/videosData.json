@@ -17,7 +17,7 @@
             "modules": [],
             "rating": "0.5",
             "notes": "",
-            "showVideo": true,
+            "deprecated": true,
             "chapters": [
                 {
                     "id": 1776975571855,
@@ -62,7 +62,7 @@
                 " Big O Notation",
                 " Hash Maps"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -90,10 +90,18 @@
                     "icon": "bi-bookmark"
                 },
                 {
-                    "id": 1776880572343,
+                    "id": 1778000963536,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Modern JavaScript Essentials",
+                    "time": "00:00:14"
+                },
+                {
+                    "id": 1778000930765,
+                    "icon": "bi-bookmark-heart",
+                    "iconColor": "text-danger",
                     "title": "Topics",
-                    "time": "00:00:14",
-                    "icon": "bi-bookmark-heart"
+                    "time": "00:00:34"
                 },
                 {
                     "id": 1776562164186,
@@ -195,7 +203,7 @@
                 " classes",
                 " modules"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": "- vite 4.1.0 used in video... "
         },
         {
@@ -233,7 +241,7 @@
             "keywords": [
                 ""
             ],
-            "showVideo": false,
+            "deprecated": false,
             "notes": ""
         },
         {
@@ -264,7 +272,7 @@
             "keywords": [
                 ""
             ],
-            "showVideo": false,
+            "deprecated": false,
             "notes": ""
         },
         {
@@ -295,7 +303,7 @@
             "keywords": [
                 ""
             ],
-            "showVideo": false,
+            "deprecated": false,
             "notes": ""
         },
         {
@@ -313,7 +321,7 @@
             "modules": [],
             "rating": 0,
             "notes": "",
-            "showVideo": true,
+            "deprecated": true,
             "chapters": [
                 {
                     "id": 1777567765513,
@@ -461,7 +469,7 @@
                 " JavaScript",
                 " Express"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": "- The video uses MongoDB Atlas, but you can use your local MongoDB (localhost:27017)"
         },
         {
@@ -479,7 +487,7 @@
             "modules": [],
             "rating": 0,
             "notes": "",
-            "showVideo": true,
+            "deprecated": true,
             "chapters": [
                 {
                     "id": 1776975571857,
@@ -586,6 +594,111 @@
                     "time": "00:45:55"
                 },
                 {
+                    "id": 1778468733755,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-10: Random housekeeping",
+                    "time": "00:51:31"
+                },
+                {
+                    "id": 1778468819933,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-11: ReactFacts Project - Markup",
+                    "time": "01:00:15"
+                },
+                {
+                    "id": 1778468879762,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-12: Pop quiz",
+                    "time": "01:04:03"
+                },
+                {
+                    "id": 1778468911652,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-13: Custom Components",
+                    "time": "01:10:16"
+                },
+                {
+                    "id": 1778468964177,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-14: Custom Components Challenge Part 2",
+                    "time": "01:17:02"
+                },
+                {
+                    "id": 1778469045572,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-15: Custom Components Quiz",
+                    "time": "01:20:41"
+                },
+                {
+                    "id": 1778469005577,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-16: Fragments",
+                    "time": "01:23:27"
+                },
+                {
+                    "id": 1778469117809,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-17: Custom Components Parent/Child Components",
+                    "time": "01:26:00"
+                },
+                {
+                    "id": 1778469162081,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-18: Styling with Classes",
+                    "time": "01:31:25"
+                },
+                {
+                    "id": 1778469239228,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-19: Organizing Components",
+                    "time": "01:40:04"
+                },
+                {
+                    "id": 1778469283122,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-20: Make Mental Outline Of Project",
+                    "time": "01:45:30"
+                },
+                {
+                    "id": 1778469325082,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-21: Initial Project Setup",
+                    "time": "01:49:25"
+                },
+                {
+                    "id": 1778469379844,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-22: ReactFacts Project Navbar & Styling",
+                    "time": "01:54:03"
+                },
+                {
+                    "id": 1778469442595,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-23: ReactFacts Project Main Content Section",
+                    "time": "02:02:10"
+                },
+                {
+                    "id": 1778469505102,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "1-24: ReactFacts Project Coloring the Bullets",
+                    "time": "02:08:48"
+                },
+                {
                     "id": 1777914059892,
                     "icon": "bi-bookmark",
                     "iconColor": "text-secondary",
@@ -607,6 +720,167 @@
                     "time": "02:18:00"
                 },
                 {
+                    "id": 1778431301220,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-2: Travel Journal - Header",
+                    "time": "02:20:30"
+                },
+                {
+                    "id": 1778431522553,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-3: Travel Journal Entry Component",
+                    "time": "02:28:05"
+                },
+                {
+                    "id": 1778431680240,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-4: Problem - Not Reusable",
+                    "time": "02:38:14"
+                },
+                {
+                    "id": 1778431756823,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-5: Props Part1: Understanding the Concept",
+                    "time": "02:40:32"
+                },
+                {
+                    "id": 1778432020417,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-6: Props Part 2: Reusable Components",
+                    "time": "02:43:52"
+                },
+                {
+                    "id": 1778431813861,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-7: Aside: JS inside JSX",
+                    "time": "02:45:47"
+                },
+                {
+                    "id": 1778432150071,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-8: Props Part 3: Create a contact component",
+                    "time": "02:53:33"
+                },
+                {
+                    "id": 1778432273828,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-9: Props Part 4: Passing data into a component",
+                    "time": "02:57:19"
+                },
+                {
+                    "id": 1778432371462,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-10: Props Part 5: Receiving props in a component",
+                    "time": "03:04:58"
+                },
+                {
+                    "id": 1778432457021,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-11: Prop quiz! (Get it??)",
+                    "time": "03:12:29"
+                },
+                {
+                    "id": 1778432564006,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-12: Destructuring props",
+                    "time": "03:16:57"
+                },
+                {
+                    "id": 1778432617903,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-13: Props practice",
+                    "time": "03:22:11"
+                },
+                {
+                    "id": 1778432676902,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-14: Non-String props",
+                    "time": "03:31:12"
+                },
+                {
+                    "id": 1778432721557,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-15: Importing static assets",
+                    "time": "03:37:25"
+                },
+                {
+                    "id": 1778432808255,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-16: Pass props to Entry component",
+                    "time": "03:40:27"
+                },
+                {
+                    "id": 1778432904229,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-17: Review - array .map()",
+                    "time": "03:46:54"
+                },
+                {
+                    "id": 1778432971747,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-18: React can render arrays",
+                    "time": "03:54:24"
+                },
+                {
+                    "id": 1778433024790,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-19: Mapping components",
+                    "time": "03:59:36"
+                },
+                {
+                    "id": 1778433065285,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-20: Map quiz!",
+                    "time": "04:05:46"
+                },
+                {
+                    "id": 1778433120067,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-21: Travel Journal: Map Entry components",
+                    "time": "04:09:52"
+                },
+                {
+                    "id": 1778433219390,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-22: Travel Journal: key prop",
+                    "time": "04:16:35"
+                },
+                {
+                    "id": 1778433300222,
+                    "icon": "bi-bookmark-star",
+                    "iconColor": "text-warning",
+                    "title": "2-23: Travel Journal: Pass objects as props",
+                    "time": "04:20:52"
+                },
+                {
+                    "id": 1778433368749,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "2-24: Travel Journal: Spread object as props",
+                    "time": "04:26:34"
+                },
+                {
                     "id": 1777914128733,
                     "icon": "bi-bookmark",
                     "iconColor": "text-secondary",
@@ -619,6 +893,34 @@
                     "iconColor": "text-secondary",
                     "title": "3-1: Section 3 Intro",
                     "time": "04:33:02"
+                },
+                {
+                    "id": 1778434016381,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "3-2:  Chef Claude: Header",
+                    "time": "04:37:42"
+                },
+                {
+                    "id": 1778431209862,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "3-3: Chef Claude: form",
+                    "time": "04:45:52"
+                },
+                {
+                    "id": 1778433967734,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "3-4: Chef Claude: Project overview",
+                    "time": "04:55:46"
+                },
+                {
+                    "id": 1778433931287,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "3-5: Event Listeners",
+                    "time": "04:57:33"
                 },
                 {
                     "id": 1777913040463,
@@ -640,6 +942,84 @@
                     "iconColor": "text-secondary",
                     "title": "4-1: Section 4 Intro",
                     "time": "09:51:21"
+                },
+                {
+                    "id": 1778439871318,
+                    "icon": "bi-bookmark-plus",
+                    "iconColor": "text-info",
+                    "title": "4-2: Meme Generator Starting Point",
+                    "time": "09:54:02",
+                    "notes": "This tutorial uses files that have been created already. You can step through this part and create the files manually though."
+                },
+                {
+                    "id": 1778440019791,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "4-3: Meme Generator State",
+                    "time": "09:56:30"
+                },
+                {
+                    "id": 1778440267367,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "4-4: Meme Generator Controlled Components - part 1",
+                    "time": "09:59:16"
+                },
+                {
+                    "id": 1778440420112,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "4-5: Meme Generator Controlled Components - part 2",
+                    "time": "10:05:15"
+                },
+                {
+                    "id": 1778440581607,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "4-6: Meme Generator Planning data fetch",
+                    "time": "10:10:58"
+                },
+                {
+                    "id": 1778440517535,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "4-7: Functional programming in React",
+                    "time": "10:13:09"
+                },
+                {
+                    "id": 1778445170570,
+                    "icon": "bi-bookmark-star",
+                    "iconColor": "text-warning",
+                    "title": "4-8: Fetching data in React",
+                    "time": "10:18:04"
+                },
+                {
+                    "id": 1778440772161,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "4-9: Intro to useEffect",
+                    "time": "10:24:08"
+                },
+                {
+                    "id": 1778440929302,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "4-10: useEffect() syntax and default behavior",
+                    "time": "10:26:55"
+                },
+                {
+                    "id": 1778441102208,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "4-11: useEffect() Dependencies array",
+                    "time": "10:30:46"
+                },
+                {
+                    "id": 1778441271544,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "4-12: useEffect empty dependencies array",
+                    "time": "10:38:19"
                 },
                 {
                     "id": 1777914261916,
@@ -709,7 +1089,7 @@
                 " Vite",
                 " Mac"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -720,14 +1100,16 @@
             "length": "00:00:00",
             "date": "",
             "description": "",
-            "authors": [],
-            "needApps": false,
+            "authors": [
+                ""
+            ],
+            "needApps": true,
             "apps": [],
             "needModules": true,
             "modules": [],
-            "rating": 0,
+            "rating": "0",
             "notes": "",
-            "showVideo": true,
+            "deprecated": true,
             "chapters": [
                 {
                     "id": 1776975571859,
@@ -736,7 +1118,9 @@
                     "icon": "bi-bookmark"
                 }
             ],
-            "keywords": [],
+            "keywords": [
+                "beef"
+            ],
             "extname": "mp4"
         },
         {
@@ -1065,7 +1449,7 @@
                 " JavaScript"
             ],
             "notes": "- He uses MongoDB Atlas, but just use \"mongodb://localhost:27017/notes_db\" as your connection string.\n- mongoose: He first asks for v.7.0.3, then installs 8.14.3, and we have 8.19.2 (using npm i mongoose@latest\n- dotenv: he wants 16.5.0,  we have 16.4.5\n-Postman version we have seemed to work for the most part.",
-            "showVideo": true
+            "deprecated": true
         },
         {
             "id": 1776019938344,
@@ -1102,7 +1486,7 @@
                 "MUI",
                 " Material UI"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -1244,7 +1628,7 @@
                 " React",
                 " Node.js"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -1277,7 +1661,7 @@
                 " JavaScript",
                 " Express"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -1318,7 +1702,7 @@
                 "node.js ",
                 "javascript"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -1378,7 +1762,7 @@
                 " JavaScript",
                 " modules"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -1398,7 +1782,7 @@
             "modules": [],
             "rating": "0",
             "notes": "",
-            "showVideo": true,
+            "deprecated": true,
             "chapters": [
                 {
                     "id": 1776975571861,
@@ -1460,7 +1844,7 @@
                 " JavaScript",
                 " Node.js"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -1543,10 +1927,100 @@
                     "icon": "bi-bookmark"
                 },
                 {
-                    "id": 1777052596081,
+                    "id": 1778252521499,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Fragments",
+                    "time": "00:27:17"
+                },
+                {
+                    "id": 1778252873888,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Rendering Lists",
+                    "time": "00:29:43"
+                },
+                {
+                    "id": 1778253526185,
+                    "icon": "bi-bookmark-star",
+                    "iconColor": "text-warning",
+                    "title": "key",
+                    "time": "00:32:13"
+                },
+                {
+                    "id": 1778253561235,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Conditional Rendering",
+                    "time": "00:33:12"
+                },
+                {
+                    "id": 1778261863930,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Handling Events",
+                    "time": "00:38:37"
+                },
+                {
+                    "id": 1778264413853,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Managing State",
+                    "time": "00:44:44"
+                },
+                {
+                    "id": 1778265544047,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Passing Data via Props",
+                    "time": "00:50:46"
+                },
+                {
+                    "id": 1778272243253,
+                    "title": "Paused at last watched point.",
+                    "time": "00:51:12",
+                    "icon": "bi-pause-circle"
+                },
+                {
+                    "id": 1778275005223,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Passing Functions via Props",
+                    "time": "00:54:43"
+                },
+                {
+                    "id": 1778275337494,
+                    "title": "Paused at last watched point.",
+                    "time": "00:57:06",
+                    "icon": "bi-pause-circle"
+                },
+                {
+                    "id": 1778282865354,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "State vs Props",
+                    "time": "00:58:28"
+                },
+                {
+                    "id": 1778282995028,
+                    "icon": "bi-bookmark-star",
+                    "iconColor": "text-warning",
                     "title": "Passing Children",
-                    "time": "01:00:02",
-                    "icon": "bi-bookmark-star"
+                    "time": "01:00:01"
+                },
+                {
+                    "id": 1778286989418,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Inspecting Components with React Dev Tools",
+                    "time": "01:05:05"
+                },
+                {
+                    "id": 1778287524722,
+                    "icon": "bi-bookmark",
+                    "iconColor": "text-secondary",
+                    "title": "Exercise: Building a Button Component",
+                    "time": "01:07:14"
                 }
             ],
             "keywords": [
@@ -1555,7 +2029,7 @@
                 " HTML"
             ],
             "notes": "- vite 4.1.0 used in video... ",
-            "showVideo": true
+            "deprecated": true
         },
         {
             "id": 1776019938352,
@@ -1604,7 +2078,7 @@
                 "Lopez",
                 " burns"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -1661,7 +2135,7 @@
                 "TypeScript",
                 " JavaScript"
             ],
-            "showVideo": false,
+            "deprecated": false,
             "notes": ""
         },
         {
@@ -1693,7 +2167,7 @@
                 "TypeScript",
                 " JavaScript"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -1725,7 +2199,7 @@
                 "TypeScript",
                 " JavaScript"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         },
         {
@@ -1743,7 +2217,7 @@
             "modules": [],
             "rating": 0,
             "notes": "",
-            "showVideo": true,
+            "deprecated": true,
             "chapters": [
                 {
                     "id": 17769755718563,
@@ -1770,7 +2244,7 @@
             "modules": [],
             "rating": 0,
             "notes": "",
-            "showVideo": true,
+            "deprecated": true,
             "chapters": [
                 {
                     "id": 1776975571865,
@@ -1854,7 +2328,7 @@
                 "Vite",
                 " Node.js"
             ],
-            "showVideo": true,
+            "deprecated": true,
             "notes": ""
         }
     ],
@@ -1879,10 +2353,10 @@
             "mongo_uri": "mongodb://localhost:27017/videosDb"
         },
         "serverMongoDbVideos": {
-            "mongo_uri": "mongodb://localhost:27017/videosMasterDb"
+            "mongo_uri": "mongodb://localhost:27017/videosDb"
         },
         "app": {
-            "showHiddenVideos": false
+            "showDeprecatedVideos": false
         }
     }
 }

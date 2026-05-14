@@ -3,9 +3,9 @@ import mongoose from 'mongoose';
 const connectDB = async () => {
   try {
     await mongoose.connect(process.env.MONGO_URI);
-    console.log('MongoDB connected successfully!')
+    console.log('videosLocalDb connected successfully!')
   } catch (error) {
-    console.error('Error connecting to MongoDB', error)
+    console.error('Error connecting to videosLocalDb', error)
     // process.exit(1) exit with failure
   }
 }
