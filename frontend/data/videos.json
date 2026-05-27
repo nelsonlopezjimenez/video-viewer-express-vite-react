@@ -5,16 +5,16 @@
       "file": "200 - Canvas Overview for Students-74677642.mp4",
       "path": "C:\\Users\\Public\\Videos\\apps\\200 - Canvas Overview for Students-74677642.mp4",
       "size": 53377870,
-      "length": "00:00:00",
+      "length": "00:04:20",
       "deprecated": false,
       "date": "",
       "description": "",
       "authors": [""],
-      "needApps": true,
+      "needApps": false,
       "apps": [],
-      "needModules": true,
+      "needModules": false,
       "modules": [],
-      "rating": "0.5",
+      "rating": "0",
       "notes": "",
       "chapters": [
         {
@@ -24,7 +24,7 @@
           "icon": "bi-bookmark"
         }
       ],
-      "keywords": ["MongoDB"],
+      "keywords": [""],
       "extname": "mp4"
     },
     {
@@ -35,6 +35,7 @@
       "extname": "webm",
       "size": 126209922,
       "length": "01:15:02",
+      "deprecated": false,
       "date": "",
       "authors": [""],
       "needApps": false,
@@ -137,7 +138,7 @@
       "extname": "mp4",
       "size": 115228616,
       "length": "00:01:50",
-      "deprecated": false,
+      "deprecated": true,
       "date": "",
       "authors": [""],
       "needApps": true,
@@ -161,7 +162,6 @@
         }
       ],
       "keywords": [""],
-      "showVideo": false,
       "notes": ""
     },
     {
@@ -172,7 +172,7 @@
       "extname": "mp4",
       "size": 248164627,
       "length": "00:04:09",
-      "deprecated": false,
+      "deprecated": true,
       "date": "",
       "authors": [""],
       "needApps": true,
@@ -189,7 +189,6 @@
         }
       ],
       "keywords": [""],
-      "showVideo": false,
       "notes": ""
     },
     {
@@ -200,7 +199,7 @@
       "extname": "mp4",
       "size": 619190664,
       "length": "00:10:39",
-      "deprecated": false,
+      "deprecated": true,
       "date": "",
       "authors": [""],
       "needApps": true,
@@ -217,7 +216,6 @@
         }
       ],
       "keywords": [""],
-      "showVideo": false,
       "notes": ""
     },
     {
@@ -225,16 +223,16 @@
       "file": "Github Tutorial _ In Depth Explanation on Git & Github (DevOps Tools) from Andrei Neagoie-6bjCvZEX52w.webm",
       "path": "C:\\Users\\Public\\Videos\\apps\\Github Tutorial _ In Depth Explanation on Git & Github (DevOps Tools) from Andrei Neagoie-6bjCvZEX52w.webm",
       "size": 124901589,
-      "length": "00:00:00",
+      "length": "00:38:10",
       "deprecated": false,
       "date": "",
       "description": "",
-      "authors": [],
+      "authors": [""],
       "needApps": false,
       "apps": [],
-      "needModules": true,
+      "needModules": false,
       "modules": [],
-      "rating": 0,
+      "rating": "0",
       "notes": "",
       "chapters": [
         {
@@ -244,7 +242,7 @@
           "icon": "bi-bookmark"
         }
       ],
-      "keywords": ["javascript"],
+      "keywords": [""],
       "extname": "webm"
     },
     {
@@ -382,16 +380,16 @@
       "file": "Learn Git In 15 Minutes-USjZcfj8yxE.mp4",
       "path": "C:\\Users\\Public\\Videos\\apps\\Learn Git In 15 Minutes-USjZcfj8yxE.mp4",
       "size": 60581257,
-      "length": "00:00:00",
+      "length": "00:15:58",
       "deprecated": false,
       "date": "",
       "description": "",
-      "authors": [],
+      "authors": [""],
       "needApps": false,
       "apps": [],
-      "needModules": true,
+      "needModules": false,
       "modules": [],
-      "rating": 0,
+      "rating": "0",
       "notes": "",
       "chapters": [
         {
@@ -401,7 +399,7 @@
           "icon": "bi-bookmark"
         }
       ],
-      "keywords": [],
+      "keywords": [""],
       "extname": "mp4"
     },
     {
@@ -876,9 +874,17 @@
           "time": "02:57:25"
         },
         {
-          "id": 1779647278207,
+          "id": 1779650061757,
+          "icon": "bi-bookmark-x",
+          "iconColor": "text-primary",
+          "title": "Deployment",
+          "time": "03:11:51",
+          "notes": "Uses an internet resource"
+        },
+        {
+          "id": 1779650065056,
           "title": "Paused at last watched point.",
-          "time": "03:10:09",
+          "time": "03:12:28",
           "icon": "bi-pause-circle"
         }
       ],
@@ -916,8 +922,7 @@
         }
       ],
       "keywords": ["MUI", " Material UI"],
-      "notes": "",
-      "deprecated": false
+      "notes": ""
     },
     {
       "id": 1776019938346,
@@ -927,6 +932,7 @@
       "extname": "webm",
       "size": 1455758017,
       "length": "11:06:04",
+      "deprecated": false,
       "date": "",
       "authors": [""],
       "needApps": false,
@@ -1061,6 +1067,7 @@
       "extname": "webm",
       "size": 452100957,
       "length": "02:34:50",
+      "deprecated": false,
       "date": "",
       "authors": [""],
       "needApps": false,
@@ -1483,7 +1490,6 @@
         }
       ],
       "keywords": ["TypeScript", " JavaScript"],
-      "showVideo": false,
       "notes": ""
     },
     {
@@ -1545,16 +1551,16 @@
       "file": "Using Git with Visual Studio Code (Official Beginner Tutorial)-i_23KUAEtUM.mp4",
       "path": "C:\\Users\\Public\\Videos\\apps\\Using Git with Visual Studio Code (Official Beginner Tutorial)-i_23KUAEtUM.mp4",
       "size": 25014640,
-      "length": "00:00:00",
+      "length": "00:06:55",
       "deprecated": false,
       "date": "",
       "description": "",
-      "authors": [],
+      "authors": [""],
       "needApps": false,
       "apps": [],
-      "needModules": true,
+      "needModules": false,
       "modules": [],
-      "rating": 0,
+      "rating": "0",
       "notes": "",
       "chapters": [
         {
@@ -1564,7 +1570,7 @@
           "icon": "bi-bookmark"
         }
       ],
-      "keywords": [],
+      "keywords": [""],
       "extname": "mp4"
     },
     {
@@ -1682,6 +1688,6 @@
     "serverMongoDbVideos": {
       "mongo_uri": "mongodb://localhost:27017/videosDb"
     },
-    "app": { "showHiddenVideos": true }
+    "app": { "showHiddenVideos": true, "showDeprecatedVideos": false }
   }
 }

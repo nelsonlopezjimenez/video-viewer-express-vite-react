@@ -295,16 +295,16 @@ let initialVideosData = {
       file: "200 - Canvas Overview for Students-74677642.mp4",
       path: "C:\\Users\\Public\\Videos\\apps\\200 - Canvas Overview for Students-74677642.mp4",
       size: 53377870,
-      length: "00:00:00",
+      length: "00:04:20",
       deprecated: false,
       date: "",
       description: "",
       authors: [""],
-      needApps: true,
+      needApps: false,
       apps: [],
-      needModules: true,
+      needModules: false,
       modules: [],
-      rating: "0.5",
+      rating: "0",
       notes: "",
       chapters: [
         {
@@ -314,7 +314,7 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
       ],
-      keywords: ["MongoDB"],
+      keywords: [""],
       extname: "mp4",
     },
     {
@@ -324,8 +324,8 @@ let initialVideosData = {
       path: "C:\\Users\\Public\\Videos\\2026\\Data Structure and Algorithm Patterns for LeetCode Interviews - Tutorial [Z_c4byLrNBU].webm",
       extname: "webm",
       size: 126209922,
-      deprecated: false,
       length: "01:15:02",
+      deprecated: false,
       date: "",
       authors: [""],
       needApps: false,
@@ -513,16 +513,16 @@ let initialVideosData = {
       file: "Github Tutorial _ In Depth Explanation on Git & Github (DevOps Tools) from Andrei Neagoie-6bjCvZEX52w.webm",
       path: "C:\\Users\\Public\\Videos\\apps\\Github Tutorial _ In Depth Explanation on Git & Github (DevOps Tools) from Andrei Neagoie-6bjCvZEX52w.webm",
       size: 124901589,
-      length: "00:00:00",
+      length: "00:38:10",
       deprecated: false,
       date: "",
       description: "",
-      authors: [],
+      authors: [""],
       needApps: false,
       apps: [],
-      needModules: true,
+      needModules: false,
       modules: [],
-      rating: 0,
+      rating: "0",
       notes: "",
       chapters: [
         {
@@ -532,7 +532,7 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
       ],
-      keywords: ["javascript"],
+      keywords: [""],
       extname: "webm",
     },
     {
@@ -671,16 +671,16 @@ let initialVideosData = {
       file: "Learn Git In 15 Minutes-USjZcfj8yxE.mp4",
       path: "C:\\Users\\Public\\Videos\\apps\\Learn Git In 15 Minutes-USjZcfj8yxE.mp4",
       size: 60581257,
-      length: "00:00:00",
+      length: "00:15:58",
       deprecated: false,
       date: "",
       description: "",
-      authors: [],
+      authors: [""],
       needApps: false,
       apps: [],
-      needModules: true,
+      needModules: false,
       modules: [],
-      rating: 0,
+      rating: "0",
       notes: "",
       chapters: [
         {
@@ -690,7 +690,7 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
       ],
-      keywords: [],
+      keywords: [""],
       extname: "mp4",
     },
     {
@@ -1160,17 +1160,25 @@ let initialVideosData = {
           time: "02:55:20",
         },
         {
-          id: 1779500852340,
-          title: "Paused at last watched point.",
-          time: "02:56:26",
-          icon: "bi-pause-circle",
-        },
-        {
           id: 1779503077705,
           icon: "bi-bookmark",
           iconColor: "text-secondary",
           title: "Detail page",
           time: "02:57:25",
+        },
+        {
+          id: 1779650061757,
+          icon: "bi-bookmark-x",
+          iconColor: "text-primary",
+          title: "Deployment",
+          time: "03:11:51",
+          notes: "Uses an internet resource",
+        },
+        {
+          id: 1779650065056,
+          title: "Paused at last watched point.",
+          time: "03:12:28",
+          icon: "bi-pause-circle",
         },
       ],
       keywords: ["MongoDB ", "Express", " React", " node", " JavaScript"],
@@ -1353,6 +1361,7 @@ let initialVideosData = {
       extname: "webm",
       size: 452100957,
       length: "02:34:50",
+      deprecated: false,
       date: "",
       authors: [""],
       needApps: false,
@@ -1370,7 +1379,6 @@ let initialVideosData = {
       ],
       keywords: ["Node.js", " JavaScript", " Express"],
       notes: "",
-      deprecated: false,
     },
     {
       id: 1776019938348,
@@ -1422,7 +1430,7 @@ let initialVideosData = {
       extname: "webm",
       size: 272164393,
       length: "01:30:07",
-      deprecated: true,
+      deprecated: false,
       date: "unknown",
       authors: ["@traversymedia"],
       needApps: true,
@@ -1837,16 +1845,16 @@ let initialVideosData = {
       file: "Using Git with Visual Studio Code (Official Beginner Tutorial)-i_23KUAEtUM.mp4",
       path: "C:\\Users\\Public\\Videos\\apps\\Using Git with Visual Studio Code (Official Beginner Tutorial)-i_23KUAEtUM.mp4",
       size: 25014640,
-      length: "00:00:00",
+      length: "00:06:55",
       deprecated: false,
       date: "",
       description: "",
-      authors: [],
+      authors: [""],
       needApps: false,
       apps: [],
-      needModules: true,
+      needModules: false,
       modules: [],
-      rating: 0,
+      rating: "0",
       notes: "",
       chapters: [
         {
@@ -1856,7 +1864,7 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
       ],
-      keywords: [],
+      keywords: [""],
       extname: "mp4",
     },
     {
@@ -1893,8 +1901,8 @@ let initialVideosData = {
       path: "C:\\Users\\Public\\Videos\\2026\\Vite Crash Course - Frontend Build Tool [do62-z3z6FM].webm",
       extname: "webm",
       size: 106575393,
-      deprecated: false,
       length: "00:40:14",
+      deprecated: false,
       date: "",
       authors: ["freecodecamp.org"],
       needApps: true,
@@ -1972,7 +1980,7 @@ let initialVideosData = {
   settings: {
     localMongoDbVideos: { mongo_uri: "mongodb://localhost:27017/videosDb" },
     serverMongoDbVideos: { mongo_uri: "mongodb://localhost:27017/videosDb" },
-    app: { showHiddenVideos: true },
+    app: { showHiddenVideos: true, showDeprecatedVideos: false },
   },
 };
 const LocalStorageMod = (obj) => {
@@ -2368,7 +2376,7 @@ function findVideoWords(video, str) {
       words = ["material ui"];
       break;
 
-      case "node .js":
+    case "node .js":
       words = ["node", "node.js"];
       break;
 
@@ -2390,13 +2398,17 @@ function findVideoWords(video, str) {
     }
   });
   words.forEach((word) => {
-    if (video.file.toLowerCase().includes(word)) { result = true };
+    if (video.file.toLowerCase().includes(word)) {
+      result = true;
+    }
   });
 
   if (keywords.length !== 0) {
     keywords.forEach((item) => {
       words.forEach((word) => {
-        if (item !== "" && item.includes(word)) { result = true };
+        if (item !== "" && item.includes(word)) {
+          result = true;
+        }
       });
     });
   }
