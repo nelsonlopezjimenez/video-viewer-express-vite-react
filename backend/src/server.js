@@ -20,8 +20,8 @@ console.log({PATH:req.path})
 next()
 })
 
-app.use('/videos', express.static('C:/Users/public/videos'));
-// app.use('/videos', express.static('C:/Users/public/videos/2026'));
+// app.use('/videos', express.static('C:/Users/public/videos'));
+app.use('/videos', express.static('C:/videos'));
 app.use("/api/videos", videosRoutes);
 
 // Optional: Handle 404 errors for non-existent files
