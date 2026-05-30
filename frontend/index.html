@@ -263,18 +263,25 @@
           type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
           data-bs-title="Set last watched point. (alt-p).">
         </button>
-        <button id="btnSkipBack10" class="btn text-secondary bi bi-skip-start mx-0 mt-1 py-0 px-1 fs-3" accesskey="["
+        <button id="btnSkipBack30" class="btn text-secondary bi bi-skip-backward mx-0 mt-1 py-0 px-0 fs-3" accesskey="."
+          type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
+          data-bs-title="Skip backward 30 seconds (alt-.).">
+        </button>
+        <button id="btnSkipBack10" class="btn text-secondary bi bi-skip-start mx-0 mt-1 py-0 px-0 fs-3" accesskey="["
           type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
           data-bs-title="Skip backward 10 seconds (alt-[).">
         </button>
-        <button id="btnSkipFwd10" class="btn text-secondary bi bi-skip-end mx-0 mt-1 py-0 px-1 fs-3" accesskey="]"
+        <button id="btnSkipFwd10" class="btn text-secondary bi bi-skip-end mx-0 mt-1 py-0 px-0 fs-3" accesskey="]"
           type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
           data-bs-title="Skip forward 10 seconds (alt-]).">
         </button>
+        <button id="btnSkipFwd30" class="btn text-secondary bi bi-skip-forward mx-0 mt-1 py-0 px-0 fs-3" accesskey="/"
+          type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
+          data-bs-title="Skip forward 30 seconds (alt-/).">
+        </button>
         <span class="m-0 p-0" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip">
-          <button id="btnEditVideoData" type="button"
-            class="btn text-secondary bi bi-pencil-square mx-0 ms-5 mt-1 py-0 px-1 fs-4" accesskey="e"
-            data-bs-toggle="modal" data-bs-target="#editVideoData" aria-controls="setChapter"
+          <button id="btnEditVideoData" class="btn text-secondary bi bi-pencil-square mx-0 ms-5 mt-1 py-0 px-1 fs-4" accesskey="e"
+            type="button" data-bs-toggle="modal" data-bs-target="#editVideoData" aria-controls="setChapter"
             data-bs-title="Edit video data (alt-e).">
           </button>
         </span>
@@ -297,7 +304,7 @@
               <input class="form-check-input" type="checkbox" role="switch" id="inpShowDeprecatedVideos">
               <label class="form-check-label" for="inpShowDeprecatedVideos"> Show Deprecated Videos</label>
             </div>
-            <div class="d-inline-flex w-50">
+            <div class="d-inline-flex w-50 mb-3">
               <select class="form-select form-select-sm my-0 py-0 w-40" id="selBookmarkView">
                 <option class="" value="all">All</option>
                 <option class="" value="default">Default</option>
@@ -305,6 +312,12 @@
               </select>
               <label for="selBookmarkView" class="ms-2">Bookmarks Shown</label>
             </div>
+            <div class="input-group mb-1">
+              <div id="divPlaybackRate" class="py-0 bi bi-speedometer text-secondary mb-3">
+                <span id="spanPlaybackRate" class="ms-1 text-white me-1">0</span>
+              </div>
+              <input type="range" min="0.25" max="5" value="1" step="0.25" class="form-range form-range-sm w-auto border-1 mx-2" id="inpPlaybackRate">
+               Playback Rate            </div>
           </div>
           <div class="modal-footer">
             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>

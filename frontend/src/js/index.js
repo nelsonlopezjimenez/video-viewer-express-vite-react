@@ -99,8 +99,10 @@ const btnEditVideoData = document.getElementById("btnEditVideoData");
 const btnPause = document.getElementById("btnPause");
 const btnSetChapter = document.getElementById("btnSetChapter");
 const btnSettings = document.getElementById("btnSettings");
+const btnSkipBack30 = document.getElementById("btnSkipBack30");
 const btnSkipBack10 = document.getElementById("btnSkipBack10");
 const btnSkipFwd10 = document.getElementById("btnSkipFwd10");
+const btnSkipFwd30 = document.getElementById("btnSkipFwd30");
 const btnSubmitChapter = document.getElementById("btnSubmitChapter");
 const btnSubmitSettings = document.getElementById("btnSubmitSettings");
 const btnSubmitAddAppMod = document.getElementById("btnSubmitAddAppMod");
@@ -116,10 +118,12 @@ const inpShowDeprecatedVideos = document.getElementById(
   "inpShowDeprecatedVideos"
 );
 const inpShowVideo = document.getElementById("inpShowVideo");
+const inpPlaybackRate = document.getElementById("inpPlaybackRate");
 const inpRating = document.getElementById("inpRating");
 
 const spanAddApp = document.getElementById("spanAddApp");
 const spanAddMod = document.getElementById("spanAddMod");
+const spanPlaybackRate = document.getElementById("spanPlaybackRate");
 const spanRatingValue = document.getElementById("spanRatingValue");
 
 const videoEl = document.getElementById("video");
@@ -155,21 +159,37 @@ btnSetChapter.addEventListener("click", function () {
 btnSettings.addEventListener("click", function () {
   editSettings();
 });
+btnSkipBack30.addEventListener("click", function () {
+  const currentPlaybackTime = videoEl.currentTime;
+  const rewindTime = currentPlaybackTime - 30;
+  if (rewindTime < 0) {
+    rewindTime = 0;
+  }
+  videoEl.currentTime = rewindTime;
+});
 btnSkipBack10.addEventListener("click", function () {
-  const currentPlaybackTime = video.currentTime;
+  const currentPlaybackTime = videoEl.currentTime;
   const rewindTime = currentPlaybackTime - 10;
   if (rewindTime < 0) {
     rewindTime = 0;
   }
-  video.currentTime = rewindTime;
+  videoEl.currentTime = rewindTime;
 });
 btnSkipFwd10.addEventListener("click", function () {
-  const currentPlaybackTime = video.currentTime;
+  const currentPlaybackTime = videoEl.currentTime;
   const forwardTime = currentPlaybackTime + 10;
   if (forwardTime < 0) {
     forwardTime = 0;
   }
-  video.currentTime = forwardTime;
+  videoEl.currentTime = forwardTime;
+});
+btnSkipFwd30.addEventListener("click", function () {
+  const currentPlaybackTime = videoEl.currentTime;
+  const forwardTime = currentPlaybackTime + 30;
+  if (forwardTime < 0) {
+    forwardTime = 0;
+  }
+  videoEl.currentTime = forwardTime;
 });
 btnSubmitAddAppMod.addEventListener("click", function (event) {
   event.preventDefault();
@@ -221,6 +241,11 @@ inpAppsRequired.addEventListener("click", function () {
     $("#spanAddApp").addClass("d-none");
     $("#divAppsRequired").addClass("d-none");
   }
+});
+inpPlaybackRate.addEventListener("change", async () => {
+  const playbackRate = inpPlaybackRate.value;
+  userVideoData.settings.playbackRate;
+  spanPlaybackRate.innerHTML = playbackRate;
 });
 inpRating.addEventListener("input", async () => {
   spanRatingValue.innerHTML = inpRating.value;
@@ -278,14 +303,17 @@ const tooltipList = [...tooltipTriggerList].map(
 
 //! Initial User Data
 let initialUserVideoData = {
+  chapters: [],
+  favorites: [],
+  settings: {
+    playbackRate:1,
+  },
   user: {
     lastName: "",
     firstName: "",
     logonAcct: "",
   },
   watched: [],
-  favorites: [],
-  chapters: [],
 };
 //! Initial Video Data
 let initialVideosData = {
@@ -1905,7 +1933,7 @@ let initialVideosData = {
   settings: {
     localMongoDbVideos: { mongo_uri: "mongodb://localhost:27017/videosDb" },
     serverMongoDbVideos: { mongo_uri: "mongodb://localhost:27017/videosDb" },
-    app: { showHiddenVideos: true, showDeprecatedVideos: false },
+    app: { showDeprecatedVideos: false },
   },
 };
 const LocalStorageMod = (obj) => {
@@ -2196,7 +2224,10 @@ function editChapter(videoId, chapId) {
     video.chapters[chapIdx].notes !== undefined
   ) {
     chapterNotes.value = video.chapters[chapIdx].notes;
+  } else {
+    document.querySelector('#inpChapterNotes').value='';
   }
+
   document.querySelector(`#inpVideoTime`).value = chapter.time;
 }
 function editVideoData(id) {
@@ -2411,19 +2442,24 @@ function loadChapters(video) {
     }
     const chapLink = [
       `  <div id="divChapterRow-${chapter.id}" class="row g-0">`,
-      `    <div class="col-sm-10dot5 px-0">`,
+      `    <div id="divChapterCol-${chapter.id}" class="col-sm-10dot5 d-inline-flex px-0">`,
       `      <div id="divChapterText-${chapter.id}" class="list-group-item border-0 py-0 px-1 bg-transparent text-secondary pe-0 small"`,
-      `        style="cursor:pointer;" onclick="seekToTime('${chapter.time}')"><span class="bi ${chapIcon} me-1 ${chapIconColor} fs-6"></span>${chapter.title} - ${chapter.time}`,
+      `        style="cursor:pointer;" onclick="seekToTime('${chapter.time}')">`,
       `      </div>`,
       `    </div>`,
       `    <div class="col-sm-1 d-inline-flex">`,
       `      <div class="list-group-item border-0 py-0 bg-transparent text-secondary bi bi-pencil-square small px-0 me-2 pointer"`,
       `         data-bs-toggle="offcanvas" data-bs-target="#setChapter" onclick="editChapter(${video.id},${chapter.id})"></div>`,
-      `      <div class="list-group-item border-0 py-0 bg-transparent text-secondary bi bi-x-circle small px-0 pointer"`,
+      `      <div class="list-group-item border-0 py-0 bg-transparent text-danger bi bi-x-circle small px-0"`,
       `        onclick="deleteChapter(${video.id},${chapter.id})">`,
       `      <div>`,
     ].join("");
     $("#divVideoChapters").append(chapLink);
+    $(`#divChapterText-${chapter.id}`).append(`<span class="bi ${chapIcon} me-1 ${chapIconColor} fs-6"></span>`);
+    $(`#divChapterText-${chapter.id}`).append(`${chapter.title} - ${chapter.time}`);
+    if(chapter.notes !== "" && chapter.notes !== undefined) {
+      $(`#divChapterCol-${chapter.id}`).append(`<span class="bi bi-file-text text-warning mx-1"></span>`);
+    }
   }
 }
 function loadVideo(id) {
@@ -2438,12 +2474,10 @@ function loadVideo(id) {
     str += `/${srcArr[i]}`;
   }
   const src = `http://localhost:3210/videos${str}`;
-  // const src = `http://localhost:3210${str}`;
-  // original below
-  // const src = `http://localhost:3210/videos/${video.file}`;
   $("#sourceVideo").attr("src", src).attr("type", `video/${video.extname}`);
   $("#video").attr("data-video-id", id);
-  document.getElementById("video").load();
+  document.getElementById("video").load(); 
+  document.getElementById("video").playbackRate = inpPlaybackRate.value;
   loadChapters(video);
 }
 function seekToTime(timeString) {
@@ -2455,6 +2489,18 @@ function seekToTime(timeString) {
 }
 function setFile(x) {
   fs.writeFileSync("../data/videos.json", JSON.stringify(videos.data, null, 2));
+}
+function setIcons() {
+  for (const video of videosData.current) {
+    for (const chapter of video.chapters) {
+      if (chapter.icon.includes("bi bi-")) {
+        const newIcon = chapter.icon.replace("bi ", "");
+        // console.log(`${chapter.icon} to ${newIcon}`);
+        chapter.icon = newIcon;
+      }
+    }
+  }
+  localStorage.setItem("videos", JSON.stringify(videosData));
 }
 function setPausedChapter() {
   videoEl.pause();
@@ -2737,15 +2783,27 @@ function submitSettings() {
       action: "get",
     });
   }
-  videosData.settings.app.showDeprecatedVideos = document.querySelector(
-    "#inpShowDeprecatedVideos"
-  ).checked;
+  // Show deprecated videos
+  videosData.settings.app.showDeprecatedVideos = document.querySelector("#inpShowDeprecatedVideos").checked;
   showDeprecatedVideos = videosData.settings.app.showDeprecatedVideos;
+  
+  // videoData
   LocalStorageMod({
     name: "videos",
     action: "set",
     data: videosData,
   });
+  
+  // Set playback rate
+  userVideoData.settings.playbackRate = document.querySelector("#inpPlaybackRate").value;
+  videoEl.playbackRate = document.querySelector("#inpPlaybackRate").value;
+
+  LocalStorageMod({
+    name: "userVideoData",
+    action: "set",
+    data: userVideoData,
+  });
+
   buildSelect();
 }
 function updateVideo2VideosData(video) {
@@ -2759,27 +2817,22 @@ function init() {
     action: "get",
     data: initialVideosData,
   });
+  // Set show deprecated videos value
+  showDeprecatedVideos = videosData.settings.app.showDeprecatedVideos;
+
   userVideoData = LocalStorageMod({
     name: "userVideoData",
     action: "get",
     data: initialUserVideoData,
   });
-  showDeprecatedVideos = videosData.settings.app.showDeprecatedVideos;
+  // Set playback rate value
+  inpPlaybackRate.value = userVideoData.settings.playbackRate;
+  spanPlaybackRate.innerHTML = inpPlaybackRate.value;
+
   buildSelect();
   buildWatchedMenu();
 }
-function setIcons() {
-  for (const video of videosData.current) {
-    for (const chapter of video.chapters) {
-      if (chapter.icon.includes("bi bi-")) {
-        const newIcon = chapter.icon.replace("bi ", "");
-        // console.log(`${chapter.icon} to ${newIcon}`);
-        chapter.icon = newIcon;
-      }
-    }
-  }
-  localStorage.setItem("videos", JSON.stringify(videosData));
-}
+
 
 videoEl.addEventListener("play", () => {
   addVideo2Watched();
