@@ -1,6 +1,5 @@
 // import lsOps from '../js/lsOps.mjs';
 // import fs from 'fs';
-
 // Path to the backup file
 const path = "../../data";
 
@@ -300,7 +299,6 @@ const tooltipTriggerList = document.querySelectorAll(
 const tooltipList = [...tooltipTriggerList].map(
   (tooltipTriggerEl) => new bootstrap.Tooltip(tooltipTriggerEl)
 );
-
 //! Initial User Data
 let initialUserVideoData = {
   chapters: [],
@@ -2045,7 +2043,7 @@ function addTableRow(video) {
   }
 }
 function addVideo2Watched() {
-  const id = videoEl.getAttribute("data-video-id");
+  const id = Number(videoEl.getAttribute("data-video-id"));
   const len = userVideoData.watched.length;
   if (len === 0) {
     userVideoData.watched.unshift(id);
@@ -2110,25 +2108,25 @@ function buildWatchedMenu() {
     const video = getVideoData(Number(watched[i]));
     const title = filenameTitle(video.file);
     const html = [
-      `<li id="liRecentlyWatched-${video.id}" data-rw-name="${title}" data-rw-id="${video.id}">`,
-      `  <a class="dropdown-item py-0 small bi bi-eye ms-3" href="#" onclick="loadVideo(${video.id})"> ${title}</a>`,
+      `<li id="liRecentlyWatched-${video.id}" class="d-inline-flex" data-rw-name="${title}" data-rw-id="${video.id}">`,
+      `  <a class="dropdown-item py-0 small bi bi-eye me-1" href="#" onclick="loadVideo(${video.id})">${title}</a>`,
+      `  <span class="bi bi-x-circle text-danger small me-1" onclick="deleteWatchedItems('item', ${video.id})"></span>`,
       `</li>`,
     ].join("");
     $(`#ulRecentlyWatched`).append(html);
   }
-
-  $(`#ulRecentlyWatched`).append(`<li><hr class="dropdown-divider my-1"></li>`);
+  $(`#ulRecentlyWatched`).append(`<li><span><hr class="dropdown-divider my-1"></li>`);
   const resetDeleteHtml = [
     `<li>`,
     `  <div class="dropdown-header py-1 small">Reset Watched List</div>`,
     `</li>`,
     `<li id="li-recycleRecentAll" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-recycle ms-3" onclick="deleteWatchedItems('list', 0)" href="#"> Recycle All</a></li>`,
-    `<li id="li-deleteRecentFirst1" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-circle ms-3" onclick="deleteWatchedItems('first',1)" href="#"> Delete First item in Recently Watched List</a></li>`,
-    `<li id="li-deleteRecentFirst2" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-circle ms-3" onclick="deleteWatchedItems('first',2)" href="#"> Delete First 2 items in Recently Watched List</a></li>`,
-    `<li id="li-deleteRecentFirst5" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-circle ms-3" onclick="deleteWatchedItems('first',5)" href="#"> Delete First 5 items in Recently Watched List</a></li>`,
-    `<li id="li-deleteRecentLast1" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-square ms-3" onclick="deleteWatchedItems('last',1)" href="#"> Delete Last item in Recently Watched List</a></li>`,
-    `<li id="li-deleteRecentLast2" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-2-square ms-3" onclick="deleteWatchedItems('last',2)" href="#"> Delete Last 2 items in Recently Watched List</a></li>`,
-    `<li id="li-deleteRecentLast5" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-5-square ms-3" onclick="deleteWatchedItems('last',5)" href="#"> Delete Last 5 items in Recently Watched List</a></li>`,
+    // `<li id="li-deleteRecentFirst1" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-circle ms-3" onclick="deleteWatchedItems('first',1)" href="#"> Delete First item in Recently Watched List</a></li>`,
+    // `<li id="li-deleteRecentFirst2" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-circle ms-3" onclick="deleteWatchedItems('first',2)" href="#"> Delete First 2 items in Recently Watched List</a></li>`,
+    // `<li id="li-deleteRecentFirst5" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-circle ms-3" onclick="deleteWatchedItems('first',5)" href="#"> Delete First 5 items in Recently Watched List</a></li>`,
+    // `<li id="li-deleteRecentLast1" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-square ms-3" onclick="deleteWatchedItems('last',1)" href="#"> Delete Last item in Recently Watched List</a></li>`,
+    // `<li id="li-deleteRecentLast2" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-2-square ms-3" onclick="deleteWatchedItems('last',2)" href="#"> Delete Last 2 items in Recently Watched List</a></li>`,
+    // `<li id="li-deleteRecentLast5" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-5-square ms-3" onclick="deleteWatchedItems('last',5)" href="#"> Delete Last 5 items in Recently Watched List</a></li>`,
   ].join("");
   $(`#ulRecentlyWatched`).append(resetDeleteHtml);
 }
@@ -2161,19 +2159,23 @@ function deleteAppMod(id, appModId, type) {
   updateVideo2VideosData(video);
   addTableRow(video);
 }
-function deleteWatchedItems(op, range) {
+function deleteWatchedItems(op, id) {
   let watched = userVideoData.watched;
   if (op === "list") {
     userVideoData.watched = [];
-  } else if (op === "first") {
-    for (let i = 0; i < range; i++) {
-      userVideoData.watched.pop();
-    }
-  } else if (op === "last") {
-    for (let i = 0; i < range; i++) {
-      userVideoData.watched.shift();
-    }
+  } else if (op === "item") {
+    // console.log(`${op}: ${id}`);
+    _.pull(userVideoData.watched, id);
   }
+  //  else if (op === "first") {
+  //   for (let i = 0; i < range; i++) {
+  //     userVideoData.watched.pop();
+  //   }
+  // } else if (op === "last") {
+  //   for (let i = 0; i < range; i++) {
+  //     userVideoData.watched.shift();
+  //   }
+  // }
   // console.log(userVideoData.watched);
   LocalStorageMod({
     name: "userVideoData",
@@ -2832,18 +2834,16 @@ function init() {
   buildSelect();
   buildWatchedMenu();
 }
-
-
 videoEl.addEventListener("play", () => {
   addVideo2Watched();
-  currentTime = formatTime(videoEl.currentTime);
-  const src = videoEl.currentSrc
-    .slice(
-      videoEl.currentSrc.lastIndexOf("/") + 1,
-      videoEl.currentSrc.lastIndexOf(".")
-    )
-    .replaceAll("%20", " ");
-  console.log(`Video ${src} started. Current time: ${currentTime}`);
+  // currentTime = formatTime(videoEl.currentTime);
+  // const src = videoEl.currentSrc
+  //   .slice(
+  //     videoEl.currentSrc.lastIndexOf("/") + 1,
+  //     videoEl.currentSrc.lastIndexOf(".")
+  //   )
+  //   .replaceAll("%20", " ");
+  // console.log(`Video ${src} started. Current time: ${currentTime}`);
 });
 
 // videoEl.addEventListener('pause', () => {
