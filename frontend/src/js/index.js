@@ -2114,7 +2114,7 @@ function buildWatchedMenu() {
     const title = filenameTitle(video.file);
     const html = [
       `<li id="liRecentlyWatched-${video.id}" class="d-inline-flex" data-rw-name="${title}" data-rw-id="${video.id}">`,
-      `  <a class="dropdown-item py-0 small bi bi-eye me-1" href="#" onclick="loadVideo(${video.id})">${title}</a>`,
+      `  <a class="dropdown-item py-0 small bi bi-eye me-1" href="#" onclick="loadVideo( {video.id})"> ${title}</a>`,
       `  <span class="bi bi-x-circle text-danger small me-1" onclick="deleteWatchedItems('item', ${video.id})"></span>`,
       `</li>`,
     ].join("");
@@ -2534,6 +2534,7 @@ function setFavorite() {
     action: "set",
     data: userVideoData,
   });
+  buildSelect();
 }
 function setFile(x) {
   fs.writeFileSync("../data/videos.json", JSON.stringify(videos.data, null, 2));
