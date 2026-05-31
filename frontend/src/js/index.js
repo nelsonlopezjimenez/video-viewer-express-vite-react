@@ -304,7 +304,7 @@ let initialUserVideoData = {
   chapters: [],
   favorites: [],
   settings: {
-    playbackRate:1,
+    playbackRate: 1,
   },
   user: {
     lastName: "",
@@ -2070,27 +2070,32 @@ function buildSelect(str) {
   $("#selVideo").empty();
   $(`#selVideo`).append(`<option value="...">Select a video below</option>`);
   for (const vid of videosData.current) {
+    const isFav = userVideoData.favorites.includes(vid.id);
+    let favHtml = '';
+    if(isFav) {
+      favHtml = `<span>&#128150; </span>`;
+    }
     if (!str || str === "All") {
       if (videosData.settings.app.showDeprecatedVideos) {
         $(`#selVideo`).append(
-          `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
+          `<option value="${vid.id}">${favHtml}${vid.file} - ${vid.length} - <span>&#11088;(${vid.rating})</span></option>`
         );
       } else if (!vid.deprecated) {
         $(`#selVideo`).append(
-          `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
+          `<option value="${vid.id}">${favHtml}${vid.file} - ${vid.length} - <span>&#11088;(${vid.rating})</span></option>`
         );
       }
     } else {
       if (showDeprecatedVideos) {
         if (findVideoWords(vid, str) === true) {
           $(`#selVideo`).append(
-            `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
+            `<option value="${vid.id}">${favHtml}${vid.file} - ${vid.length} - <span>&#11088;(${vid.rating})</span></option>`
           );
         }
       } else if (!vid.deprecated) {
         if (findVideoWords(vid, str) === true) {
           $(`#selVideo`).append(
-            `<option value="${vid.id}">${vid.file} - ${vid.length} - <span style="color:yellow">Stars(${vid.rating})</span></option>`
+            `<option value="${vid.id}">${favHtml}${vid.file} - ${vid.length} - <span>&#11088;(${vid.rating})</span></option>`
           );
         }
       }
@@ -2115,7 +2120,9 @@ function buildWatchedMenu() {
     ].join("");
     $(`#ulRecentlyWatched`).append(html);
   }
-  $(`#ulRecentlyWatched`).append(`<li><span><hr class="dropdown-divider my-1"></li>`);
+  $(`#ulRecentlyWatched`).append(
+    `<li><span><hr class="dropdown-divider my-1"></li>`
+  );
   const resetDeleteHtml = [
     `<li>`,
     `  <div class="dropdown-header py-1 small">Reset Watched List</div>`,
@@ -2227,7 +2234,7 @@ function editChapter(videoId, chapId) {
   ) {
     chapterNotes.value = video.chapters[chapIdx].notes;
   } else {
-    document.querySelector('#inpChapterNotes').value='';
+    document.querySelector("#inpChapterNotes").value = "";
   }
 
   document.querySelector(`#inpVideoTime`).value = chapter.time;
@@ -2457,10 +2464,16 @@ function loadChapters(video) {
       `      <div>`,
     ].join("");
     $("#divVideoChapters").append(chapLink);
-    $(`#divChapterText-${chapter.id}`).append(`<span class="bi ${chapIcon} me-1 ${chapIconColor} fs-6"></span>`);
-    $(`#divChapterText-${chapter.id}`).append(`${chapter.title} - ${chapter.time}`);
-    if(chapter.notes !== "" && chapter.notes !== undefined) {
-      $(`#divChapterCol-${chapter.id}`).append(`<span class="bi bi-file-text text-warning mx-1"></span>`);
+    $(`#divChapterText-${chapter.id}`).append(
+      `<span class="bi ${chapIcon} me-1 ${chapIconColor} fs-6"></span>`
+    );
+    $(`#divChapterText-${chapter.id}`).append(
+      `${chapter.title} - ${chapter.time}`
+    );
+    if (chapter.notes !== "" && chapter.notes !== undefined) {
+      $(`#divChapterCol-${chapter.id}`).append(
+        `<span class="bi bi-file-text text-warning mx-1"></span>`
+      );
     }
   }
 }
@@ -2468,6 +2481,19 @@ function loadVideo(id) {
   const video = _.find(videosData.current, { id: id });
   $(`#liVideoTitle`).empty().html(filenameTitle(video.file));
   setRating(video.rating);
+  // Set favorite
+  const favIcon = document.querySelector("#divFavorite");
+  if (userVideoData.favorites.includes(id)) {
+    if(favIcon.classList.contains("bi-heart")) {
+      favIcon.classList.remove("bi-heart");
+      favIcon.classList.add("bi-heart-fill");
+    }
+  } else {
+    if (favIcon.classList.contains("bi-heart-fill")) {
+      favIcon.classList.remove("bi-heart-fill");
+      favIcon.classList.add("bi-heart");
+    }
+  }
   let srcPath = video.path;
   let srcArr = srcPath.split("\\");
   srcArr = srcArr.slice(srcArr.indexOf("Videos") + 1);
@@ -2478,7 +2504,7 @@ function loadVideo(id) {
   const src = `http://localhost:3210/videos${str}`;
   $("#sourceVideo").attr("src", src).attr("type", `video/${video.extname}`);
   $("#video").attr("data-video-id", id);
-  document.getElementById("video").load(); 
+  document.getElementById("video").load();
   document.getElementById("video").playbackRate = inpPlaybackRate.value;
   loadChapters(video);
 }
@@ -2488,6 +2514,26 @@ function seekToTime(timeString) {
   const totalSeconds = hours * 3600 + minutes * 60 + seconds;
   // Seek to the time (this may not work perfectly on all browsers)
   videoEl.currentTime = totalSeconds;
+}
+function setFavorite() {
+  const favIcon = document.querySelector("#divFavorite");
+  const favorite = Number(videoEl.getAttribute("data-video-id"));
+
+  if (favIcon.classList.contains("bi-heart")) {
+    favIcon.classList.remove("bi-heart");
+    favIcon.classList.add("bi-heart-fill");
+    userVideoData.favorites.push(favorite);
+  } else {
+    favIcon.classList.remove("bi-heart-fill");
+    favIcon.classList.add("bi-heart");
+    _.pull(userVideoData.favorites, favorite);
+  }
+
+  LocalStorageMod({
+    name: "userVideoData",
+    action: "set",
+    data: userVideoData,
+  });
 }
 function setFile(x) {
   fs.writeFileSync("../data/videos.json", JSON.stringify(videos.data, null, 2));
@@ -2786,18 +2832,21 @@ function submitSettings() {
     });
   }
   // Show deprecated videos
-  videosData.settings.app.showDeprecatedVideos = document.querySelector("#inpShowDeprecatedVideos").checked;
+  videosData.settings.app.showDeprecatedVideos = document.querySelector(
+    "#inpShowDeprecatedVideos"
+  ).checked;
   showDeprecatedVideos = videosData.settings.app.showDeprecatedVideos;
-  
+
   // videoData
   LocalStorageMod({
     name: "videos",
     action: "set",
     data: videosData,
   });
-  
+
   // Set playback rate
-  userVideoData.settings.playbackRate = document.querySelector("#inpPlaybackRate").value;
+  userVideoData.settings.playbackRate =
+    document.querySelector("#inpPlaybackRate").value;
   videoEl.playbackRate = document.querySelector("#inpPlaybackRate").value;
 
   LocalStorageMod({

@@ -67,7 +67,8 @@
                 <li>
                   <div class="dropdown-header py-1 small">IDE</div>
                 </li>
-                <li id="li-Vsc" data-dropdown-name="VisualStudioCode"><a class="dropdown-item py-0 small" href="#">Visual Studio
+                <li id="li-Vsc" data-dropdown-name="VisualStudioCode"><a class="dropdown-item py-0 small"
+                    href="#">Visual Studio
                     Code</a></li>
                 <li>
                   <hr class="dropdown-divider my-1">
@@ -145,7 +146,8 @@
               </ul>
             </div>
             <div class="dropdown ms-2">
-              <button class="btn btn-sm dropdown-toggle text-secondary py-0 border-0" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <button class="btn btn-sm dropdown-toggle text-secondary py-0 border-0" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false">
                 Watched
               </button>
               <ul id="ulRecentlyWatched" class="dropdown-menu">
@@ -166,7 +168,8 @@
         </div>
         <div class="col-6 d-flex justify-content-around p-0 flex-nowrap">
           <div class="input-group w-50 my-0 px-0 py-1">
-            <input id="inpSearch" type="text" class="form-control form-control-sm form" placeholder="Enter search term ( 3 or more characters)..." aria-label="search"
+            <input id="inpSearch" type="text" class="form-control form-control-sm form"
+              placeholder="Enter search term ( 3 or more characters)..." aria-label="search"
               aria-describedby="search bar">
             <span class="input-group-text bi bi-search py-0" id="basic-addon2"></span>
           </div>
@@ -233,6 +236,7 @@
               </li>
             </ul>
           </div>
+          <div class="bi bi-person fs-4 mt-0"></div>
         </div>
       </div>
     </div>
@@ -243,8 +247,11 @@
   <div class="row col-x m-0 p-0">
     <div class="col-ls p-0">
       <div class="nav">
-        <li id="liVideoTitle" class="nav-item ps-1 text-center pe-3"></li>
-        <div id="divRating" class="navbar-nav me-auto mb-lg-0 flex-row"></div>
+        <li id="liAverageRatingValue" class=" py-0 bi bi-star-fill text-warning ms-2">
+          <span id="spanAverageRatingValue" class="ms-1 text-white">4.5</span>
+          <span id="spanNumberOfRaters" class="ms-1 text-warning me-1">(21)</span>
+        </li>
+        <li id="liVideoTitle" class="nav-item ps-1 text-center pe-1"></li>
       </div>
       <video id="video" class="" width="100%" height="auto" controls>
         <source id="sourceVideo" src="" type="video/webm">
@@ -252,43 +259,46 @@
       </video>
     </div>
     <div class="col-rs ms-1 p-0">
-      <div id="divToolbar">
-        <span class="m-0 p-0" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip"
-          data-bs-title="Set Chapter (alt-a).">
-          <button id="btnSetChapter" class="btn btn-primary bi bi-bookmark-plus ms-2 mt-1 py-0 px-1" accesskey="a"
-            type="button" data-bs-toggle="offcanvas" data-bs-target="#setChapter" aria-controls="setChapter">
-          </button>
-        </span>
-        <button id="btnPause" class="btn bi bi-pause-circle text-cyan mx-0 mt-1 py-0 px-1 fs-5" accesskey="p"
+      <div id="divToolbar" class="hstack">
+        <button id="btnSetChapter" class="btn btn-primary bi bi-bookmark-plus ms-1 mt-1 me-1 py-0 px-0 small" accesskey="a"
+          type="button" data-bs-toggle="offcanvas" data-bs-target="#setChapter" aria-controls="setChapter">
+          <span class="m-0 p-0" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-custom-class="custom-tooltip"
+            data-bs-title="Set Chapter (alt-a).">
+          </span>
+        </button>
+        <button id="btnPause" class="btn bi bi-pause-circle text-cyan mx-0 mt-1 me-1 py-0 px-1 fs-4" accesskey="p"
           type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
           data-bs-title="Set last watched point. (alt-p).">
         </button>
-        <button id="btnSkipBack30" class="btn text-secondary bi bi-skip-backward mx-0 mt-1 py-0 px-0 fs-3" accesskey="."
+        <button id="btnSkipBack30" class="btn text-secondary bi bi-skip-backward mx-0 mt-1 py-0 px-0 fs-4" accesskey="."
           type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
           data-bs-title="Skip backward 30 seconds (alt-.).">
         </button>
-        <button id="btnSkipBack10" class="btn text-secondary bi bi-skip-start mx-0 mt-1 py-0 px-0 fs-3" accesskey="["
+        <button id="btnSkipBack10" class="btn text-secondary bi bi-skip-start mx-0 mt-1 py-0 px-0 fs-4" accesskey="["
           type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
           data-bs-title="Skip backward 10 seconds (alt-[).">
         </button>
-        <button id="btnSkipFwd10" class="btn text-secondary bi bi-skip-end mx-0 mt-1 py-0 px-0 fs-3" accesskey="]"
+        <button id="btnSkipFwd10" class="btn text-secondary bi bi-skip-end mx-0 mt-1 py-0 px-0 fs-4" accesskey="]"
           type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
           data-bs-title="Skip forward 10 seconds (alt-]).">
         </button>
-        <button id="btnSkipFwd30" class="btn text-secondary bi bi-skip-forward mx-0 mt-1 py-0 px-0 fs-3" accesskey="/"
+        <button id="btnSkipFwd30" class="btn text-secondary bi bi-skip-forward mx-0 mt-1 py-0 px-0 fs-4" accesskey="/"
           type="button" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip"
           data-bs-title="Skip forward 30 seconds (alt-/).">
         </button>
-        <span class="m-0 p-0" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip">
-          <button id="btnEditVideoData" class="btn text-secondary bi bi-pencil-square mx-0 ms-5 mt-1 py-0 px-1 fs-4" accesskey="e"
-            type="button" data-bs-toggle="modal" data-bs-target="#editVideoData" aria-controls="setChapter"
-            data-bs-title="Edit video data (alt-e).">
+        <span class="m-0 p-0 ms-1" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-custom-class="custom-tooltip">
+          <button id="btnEditVideoData" class="btn text-secondary bi bi-pencil-square mx-0 mt-1 py-0 px-0 fs-4"
+            accesskey="e" type="button" data-bs-toggle="modal" data-bs-target="#editVideoData"
+            aria-controls="setChapter" data-bs-title="Edit video data (alt-e).">
           </button>
         </span>
-        <hr class="m-1">
+        <div id="divFavorite" class="bi bi-heart text-danger ms-2 mt-1 fs-5" data-video-favorite="false" onclick="setFavorite()"></div>
+        <div id="divRating" class="navbar-nav ms-2 mb-lg-0 flex-row"></div>
       </div>
-      <h6 class="ms-1">Chapters</h6>
-      <div id="divVideoChapters" class="list-group list-group-flush bg-transparent vh-custom py-0 overflow-y-auto"></div>
+      <hr class="m-1">
+      <h6 class="ms-2">Chapters</h6>
+      <div id="divVideoChapters" class="list-group list-group-flush bg-transparent vh-custom py-0 overflow-y-auto">
+      </div>
     </div>
     <!-- settings modal -->
     <div class="modal fade" id="divModalSettings" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
@@ -316,8 +326,10 @@
               <div id="divPlaybackRate" class="py-0 bi bi-speedometer text-secondary mb-3">
                 <span id="spanPlaybackRate" class="ms-1 text-white me-1">0</span>
               </div>
-              <input type="range" min="0.25" max="5" value="1" step="0.25" class="form-range form-range-sm w-auto border-1 mx-2" id="inpPlaybackRate">
-               Playback Rate            </div>
+              <input type="range" min="0.25" max="5" value="1" step="0.25"
+                class="form-range form-range-sm w-auto border-1 mx-2" id="inpPlaybackRate">
+              Playback Rate
+            </div>
           </div>
           <div class="modal-footer">
             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
@@ -340,50 +352,56 @@
       <div class="offcanvas-body py-1">
         <form id="formChapter">
           <!-- <div class="row"> -->
-            <!-- <div class="col-7"> -->
-              <div class="input-group mb-2">
-                <span id="spanVideoChapter" class="input-group-text py-0">Chapter</span>
-                <input id="inpVideoChapter" type="text" class="form-control form-control-sm py-0"
-                  placeholder="Enter chapter name." aria-label="Title" aria-describedby="inpvideoChapter" tabindex="7">
-              </div>
-              <div class="d-inline-flex mb-2">
-                <div class="custom-control custom-radio custom-control-inline me-3">
-                  <input type="radio" id="inpRadioBookmarkDefault" name="inpRadioBookmark" class="custom-control-input"
-                    data-video-iconcolor="text-secondary" data-video-icon="default" checked  tabindex="8">
-                  <label class="custom-control-label bi bi-bookmark text-secondary" for="inpRadioBookmarkDefault"> Default</label>
-                </div>
-                <div class="custom-control custom-radio custom-control-inline me-3">
-                  <input type="radio" id="inpRadioBookmarkCheck" name="inpRadioBookmark" class="custom-control-input"
-                    data-video-iconcolor="text-success" data-video-icon="check" >
-                  <label class="custom-control-label bi bi-bookmark-check text-success" for="inpRadioBookmarkCheck">
-                    Check/Validate</label>
-                </div>
-                <div class="custom-control custom-radio custom-control-inline me-3">
-                  <input type="radio" id="inpRadioBookmarkFavorite" name="inpRadioBookmark" class="custom-control-input"
-                    data-video-iconcolor="text-danger" data-video-icon="favorite">
-                  <label class="custom-control-label bi bi-bookmark-heart text-danger" for="inpRadioBookmarkFavorite"> Favorite</label>
-                </div>
-                <div class="custom-control custom-radio custom-control-inline me-3">
-                  <input type="radio" id="inpRadioBookmarkImportant" name="inpRadioBookmark" class="custom-control-input"
-                    data-video-iconcolor="text-warning" data-video-icon="important">
-                  <label class="custom-control-label bi bi-bookmark-star text-warning" for="inpRadioBookmarkImportant"> Important</label>
-                </div>
-                <div class="custom-control custom-radio custom-control-inline me-3">
-                  <input type="radio" id="inpRadioBookmarkInstall" name="inpRadioBookmark" class="custom-control-input"
-                    data-video-iconcolor="text-info" data-video-icon="install">
-                  <label class="custom-control-label bi bi-bookmark-plus text-info" for="inpRadioBookmarkInstall"> Install/Setup</label>
-                </div>
-                <div class="custom-control custom-radio custom-control-inline">
-                  <input type="radio" id="inpRadioBookmarkIssue" name="inpRadioBookmark" class="custom-control-input"
-                    data-video-iconcolor="text-primary" data-video-icon="issue">
-                  <label class="custom-control-label bi bi-bookmark-x text-primary" for="inpRadioBookmarkIssue"> Issue</label>
-                </div>
-              </div>
+          <!-- <div class="col-7"> -->
+          <div class="input-group mb-2">
+            <span id="spanVideoChapter" class="input-group-text py-0">Chapter</span>
+            <input id="inpVideoChapter" type="text" class="form-control form-control-sm py-0"
+              placeholder="Enter chapter name." aria-label="Title" aria-describedby="inpvideoChapter" tabindex="7">
+          </div>
+          <div class="d-inline-flex mb-2">
+            <div class="custom-control custom-radio custom-control-inline me-3">
+              <input type="radio" id="inpRadioBookmarkDefault" name="inpRadioBookmark" class="custom-control-input"
+                data-video-iconcolor="text-secondary" data-video-icon="default" checked tabindex="8">
+              <label class="custom-control-label bi bi-bookmark text-secondary" for="inpRadioBookmarkDefault">
+                Default</label>
+            </div>
+            <div class="custom-control custom-radio custom-control-inline me-3">
+              <input type="radio" id="inpRadioBookmarkCheck" name="inpRadioBookmark" class="custom-control-input"
+                data-video-iconcolor="text-success" data-video-icon="check">
+              <label class="custom-control-label bi bi-bookmark-check text-success" for="inpRadioBookmarkCheck">
+                Check/Validate</label>
+            </div>
+            <div class="custom-control custom-radio custom-control-inline me-3">
+              <input type="radio" id="inpRadioBookmarkFavorite" name="inpRadioBookmark" class="custom-control-input"
+                data-video-iconcolor="text-danger" data-video-icon="favorite">
+              <label class="custom-control-label bi bi-bookmark-heart text-danger" for="inpRadioBookmarkFavorite">
+                Favorite</label>
+            </div>
+            <div class="custom-control custom-radio custom-control-inline me-3">
+              <input type="radio" id="inpRadioBookmarkImportant" name="inpRadioBookmark" class="custom-control-input"
+                data-video-iconcolor="text-warning" data-video-icon="important">
+              <label class="custom-control-label bi bi-bookmark-star text-warning" for="inpRadioBookmarkImportant">
+                Important</label>
+            </div>
+            <div class="custom-control custom-radio custom-control-inline me-3">
+              <input type="radio" id="inpRadioBookmarkInstall" name="inpRadioBookmark" class="custom-control-input"
+                data-video-iconcolor="text-info" data-video-icon="install">
+              <label class="custom-control-label bi bi-bookmark-plus text-info" for="inpRadioBookmarkInstall">
+                Install/Setup</label>
+            </div>
+            <div class="custom-control custom-radio custom-control-inline">
+              <input type="radio" id="inpRadioBookmarkIssue" name="inpRadioBookmark" class="custom-control-input"
+                data-video-iconcolor="text-primary" data-video-icon="issue">
+              <label class="custom-control-label bi bi-bookmark-x text-primary" for="inpRadioBookmarkIssue">
+                Issue</label>
+            </div>
+          </div>
           <div class="row w-100">
             <div class="col-10">
               <div class="input-group mb-2">
                 <span id="spanChapterNotes" class="input-group-text">Notes</span>
-                <textarea id="inpChapterNotes" class="form-control form-control-sm py-0" rows="4" placeholder="...optional" aria-label="Notes"  tabindex="10"></textarea>
+                <textarea id="inpChapterNotes" class="form-control form-control-sm py-0" rows="4"
+                  placeholder="...optional" aria-label="Notes" tabindex="10"></textarea>
               </div>
             </div>
             <div class="col-2">
@@ -391,9 +409,9 @@
                 <span id="spanVideoTime" class="input-group-text py-0">Time</span>
                 <input id="inpVideoTime" type="text" class="form-control form-control-sm py-0" placeholder="..."
                   aria-label="Title" aria-describedby="spanvideoTime" tabindex="10">
-              </div>  
+              </div>
               <button id="btnSubmitChapter" type="reset" class="btn btn-secondary py-0" data-bs-dismiss="offcanvas"
-                data-video-action="" tabindex="11">Submit</button>  
+                data-video-action="" tabindex="11">Submit</button>
             </div>
           </div>
         </form>
@@ -417,8 +435,10 @@
                   <label class="form-check-label" for="inpShowVideo">Deprecated</label>
                 </div>
                 <div class="input-group mb-1">
-                  <div id="divRatingValue" class="py-0 bi bi-star-fill text-warning ms-1"> <span id="spanRatingValue" class="ms-1 text-white me-1"></span></div>
-                  <input type="range" min="0" max="5" value="0" step="0.5" class="form-range form-range-sm w-auto border-1 ms-1" id="inpRating">
+                  <div id="divRatingValue" class="py-0 bi bi-star-fill text-warning ms-1"> <span id="spanRatingValue"
+                      class="ms-1 text-white me-1"></span></div>
+                  <input type="range" min="0" max="5" value="0" step="0.5"
+                    class="form-range form-range-sm w-auto border-1 ms-1" id="inpRating">
                 </div>
               </div>
               <div class="input-group mb-1">
@@ -520,7 +540,7 @@
         </div>
       </div>
     </div>
-    
+
     <div class="modal fade" id="addRequiredObject" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
       aria-labelledby="addRequiredItem" style="display: none;">
       <div class="modal-dialog modal-xl">
