@@ -386,7 +386,7 @@ let initialVideosData = {
       apps: [],
       needModules: false,
       modules: [],
-      rating: "2",
+      rating: "4",
       chapters: [
         {
           id: 1776127531096,
@@ -652,7 +652,7 @@ let initialVideosData = {
       apps: [],
       needModules: false,
       modules: [],
-      rating: 0,
+      rating: "4.5",
       chapters: [
         {
           id: 1776127641699,
@@ -661,10 +661,151 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
         {
-          id: 1777244613983,
-          title: "Section1-Lesson4: Local Setup with Vite",
-          time: "00:18:20",
+          id: 1780189895112,
           icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "The Course",
+          time: "00:01:16",
+        },
+        {
+          id: 1780190012728,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-1: Static Pages",
+          time: "00:06:08",
+        },
+        {
+          id: 1780190087790,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-2: First react Code",
+          time: "00:08:39",
+        },
+        {
+          id: 1780190211189,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-3: First React Challenge",
+          time: "00:15:19",
+        },
+        {
+          id: 1780190378086,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-4: Local Setup w/ Vite",
+          time: "00:18:20",
+        },
+        {
+          id: 1780190487445,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-5: Libraries/Frameworks",
+          time: "00:24:25",
+        },
+        {
+          id: 1780190585452,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-6: React.createElement()",
+          time: "00:33:21",
+        },
+        {
+          id: 1780190619573,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-7: JSX",
+          time: "00:36:12",
+        },
+        {
+          id: 1780190712556,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-8: Why React? It's Composable!",
+          time: "00:38:28",
+        },
+        {
+          id: 1780190777934,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-9: Why  React? It's Declarative!",
+          time: "00:45:55",
+        },
+        {
+          id: 1780190843152,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-10: Random housekeeping",
+          time: "00:51:30",
+        },
+        {
+          id: 1780190909643,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-11: ReactFacts Project - Markup",
+          time: "01:00:15",
+        },
+        {
+          id: 1780190949595,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-12: Pop quiz",
+          time: "01:04:03",
+        },
+        {
+          id: 1780190986439,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-13: Custom Components",
+          time: "01:10:16",
+        },
+        {
+          id: 1780191040244,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-14: Custom Components Challenge Part 2",
+          time: "01:17:01",
+        },
+        {
+          id: 1780191164445,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-15: Custom Components Quiz",
+          time: "01:20:40",
+        },
+        {
+          id: 1780191224434,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-16: Fragments",
+          time: "01:23:27",
+        },
+        {
+          id: 1780191273155,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-17: Custom Components Parent/Child Components",
+          time: "01:25:59",
+        },
+        {
+          id: 1780191312445,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-18: Styling with Classes",
+          time: "01:31:25",
+        },
+        {
+          id: 1780191388667,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-19: Organizing Components",
+          time: "01:40:04",
+        },
+        {
+          id: 1780191428811,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-20: Make Mental Outline of Project",
+          time: "01:45:30",
         },
         {
           id: 1777081336730,
@@ -673,16 +814,240 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
         {
+          id: 1780191483763,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-21: Initial Project Setup",
+          time: "01:49:24",
+        },
+        {
+          id: 1780191770033,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-22: ReactFacts Project: Navbar & Styling",
+          time: "01:54:03",
+        },
+        {
+          id: 1780191759276,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-23: ReactFacts Project: Main Content Section",
+          time: "02:02:09",
+        },
+        {
+          id: 1780191750633,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-24: ReactFacts Project: Coloring the Bullets",
+          time: "02:08:48",
+        },
+        {
+          id: 1780191737202,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-25: ReactFacts Project:  Add Background Image",
+          time: "02:10:58",
+        },
+        {
+          id: 1780191843706,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "1-26: Section 1 Recap",
+          time: "02:15:46",
+        },
+        {
           id: 1777244693091,
           title: "Section2-Lesson1: Section 2 Intro",
           time: "02:18:00",
           icon: "bi-bookmark",
         },
         {
+          id: 1780191874834,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-1: Section 2 Intro",
+          time: "02:18:00",
+        },
+        {
+          id: 1780191914131,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-2: Travel Journal - Header",
+          time: "02:20:28",
+        },
+        {
+          id: 1780191991850,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-3: Travel Journal Entry Component",
+          time: "02:28:05",
+        },
+        {
+          id: 1780192049403,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-4: Problem - Not reusable",
+          time: "02:38:14",
+        },
+        {
+          id: 1780192108688,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-5: Props Part 1: Understanding the Concept",
+          time: "02:40:32",
+        },
+        {
+          id: 1780192163682,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-6: Props Part 2: Reusable Components",
+          time: "02:43:52",
+        },
+        {
+          id: 1780192191802,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-7: Aside JS inside JSX",
+          time: "02:45:47",
+        },
+        {
+          id: 1780192302200,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-8: Props Part 3: Create a Contact Component",
+          time: "02:53:33",
+        },
+        {
+          id: 1780192377152,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-9: Props Part 4: Passing Data Into a Component",
+          time: "02:57:20",
+        },
+        {
+          id: 1780192443275,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-10: Props Part 5: Receiving props in a component",
+          time: "03:04:57",
+        },
+        {
+          id: 1780192558546,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-11: Prop quiz! (Get it??)",
+          time: "03:12:29",
+        },
+        {
+          id: 1780192613024,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-12: Destructuring props",
+          time: "03:16:57",
+        },
+        {
+          id: 1780192683320,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-12: Destructuring props",
+          time: "03:16:58",
+        },
+        {
+          id: 1780192730264,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-13: Props practice",
+          time: "03:22:10",
+        },
+        {
+          id: 1780192843359,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-14: Non-string props",
+          time: "03:31:11",
+        },
+        {
+          id: 1780192894631,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-15: Importing static assets",
+          time: "03:37:25",
+        },
+        {
+          id: 1780192931911,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-16: Pass props to Entry component",
+          time: "03:40:26",
+        },
+        {
+          id: 1780192995896,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-17: Review - array .map()",
+          time: "03:46:54",
+        },
+        {
+          id: 1780193166271,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-18: React can render arrays",
+          time: "03:54:24",
+        },
+        {
           id: 1777470445527,
           title: "Paused at last watched point.",
           time: "03:58:58",
           icon: "bi-pause-circle",
+        },
+        {
+          id: 1780193214487,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-19: Mapping components",
+          time: "03:59:35",
+        },
+        {
+          id: 1780193244752,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-20: Map quiz!",
+          time: "04:05:46",
+        },
+        {
+          id: 1780193305294,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-21: Travel Journal: Map Entry Components",
+          time: "04:09:52",
+        },
+        {
+          id: 1780193343799,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-22: Travel Journal: key prop",
+          time: "04:16:36",
+        },
+        {
+          id: 1780193408823,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-23: Travel Journal: Pass objects as props",
+          time: "04:20:52",
+        },
+        {
+          id: 1780193476726,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-24: Travel Journal: Spread object as props",
+          time: "04:26:34",
+        },
+        {
+          id: 1780193507813,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "2-25: Section 2 Recap",
+          time: "04:30:52",
         },
         {
           id: 1777244925832,
@@ -1301,7 +1666,7 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
       ],
-      keywords: ["MongoDB", " Express", " React", " Node.js"],
+      keywords: ["MongoDB", " Express", " Node.js"],
       notes: "",
     },
     {
@@ -1519,9 +1884,28 @@ let initialVideosData = {
           versionAvailable: true,
         },
       ],
-      needModules: false,
-      modules: [],
-      rating: "3",
+      needModules: true,
+      modules: [
+        {
+          id: 1780099430055,
+          name: "react",
+          videoVersion: "18.2.0",
+          versionAvailable: true,
+        },
+        {
+          id: 1780099447087,
+          name: "react-dom",
+          videoVersion: "18.2.0",
+          versionAvailable: true,
+        },
+        {
+          id: 1780099285671,
+          name: "typescript",
+          videoVersion: "4.9.3",
+          versionAvailable: false,
+        },
+      ],
+      rating: "4.5",
       chapters: [
         {
           id: 1776127809761,
@@ -1619,11 +2003,11 @@ let initialVideosData = {
           time: "00:29:43",
         },
         {
-          id: 1779121202017,
+          id: 1780078891716,
           icon: "bi-bookmark",
           iconColor: "text-secondary",
           title: "Conditional Rendering",
-          time: "00:33:12",
+          time: "00:33:13",
         },
         {
           id: 1779121313346,
@@ -1632,14 +2016,95 @@ let initialVideosData = {
           icon: "bi-pause-circle",
         },
         {
+          id: 1780078990780,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Handling Events",
+          time: "00:38:36",
+        },
+        {
+          id: 1780079385561,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Managing State",
+          time: "00:44:43",
+        },
+        {
+          id: 1780079253123,
+          title: "Paused at last watched point.",
+          time: "00:49:19",
+          icon: "bi-pause-circle",
+        },
+        {
+          id: 1780079293064,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Passing Data via Props",
+          time: "00:50:45",
+        },
+        {
+          id: 1780079500097,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Passing Functions via Props",
+          time: "00:54:42",
+        },
+        {
+          id: 1780079551059,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "State vs Props",
+          time: "00:58:28",
+        },
+        {
           id: 1777052596081,
           title: "Passing Children",
           time: "01:00:02",
           icon: "bi-bookmark-star",
         },
+        {
+          id: 1780079657731,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Inspecting Components with React Dev Tools",
+          time: "01:05:06",
+        },
+        {
+          id: 1780087814015,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Exercise: Building a Button Component",
+          time: "01:07:16",
+          notes:
+            "To see Bootstrap buttons: \n- Open Zeal app\n- Select Bootstrap 5\n- Select Guides\n- Select Buttons",
+        },
+        {
+          id: 1780105485014,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Solution: Building a Button Component",
+          time: "01:08:13",
+        },
+        {
+          id: 1780087803315,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Exercise: Showing an Alert",
+          time: "01:14:17",
+          notes:
+            "To see Bootstrap buttons: \n- Open Zeal app\n- Select Bootstrap 5\n- Select Guides\n- Select Alerts",
+        },
+        {
+          id: 1780105472277,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Solution: Showing an Alert",
+          time: "01:15:05",
+        },
       ],
       keywords: ["JavaScript", " React", " HTML", " bootstrap"],
-      notes: "- vite 4.1.0 used in video... ",
+      notes:
+        "- vite 4.1.0 used in video\n- We have typescript 4.9.5 in verdaccio storage",
     },
     {
       id: 1776019938352,
@@ -1931,7 +2396,7 @@ let initialVideosData = {
   settings: {
     localMongoDbVideos: { mongo_uri: "mongodb://localhost:27017/videosDb" },
     serverMongoDbVideos: { mongo_uri: "mongodb://localhost:27017/videosDb" },
-    app: { showDeprecatedVideos: false },
+    app: { showHiddenVideos: true, showDeprecatedVideos: false },
   },
 };
 const LocalStorageMod = (obj) => {
@@ -2071,8 +2536,8 @@ function buildSelect(str) {
   $(`#selVideo`).append(`<option value="...">Select a video below</option>`);
   for (const vid of videosData.current) {
     const isFav = userVideoData.favorites.includes(vid.id);
-    let favHtml = '';
-    if(isFav) {
+    let favHtml = "";
+    if (isFav) {
       favHtml = `<span>&#128150; </span>`;
     }
     if (!str || str === "All") {
@@ -2411,6 +2876,8 @@ function getVideoData(id) {
 function loadChapters(video) {
   $("#divVideoChapters").empty();
   let chapIcon, chapIconColor;
+  // const chaptersCount = video.chapters.length;
+  $("#spanChaptersCount").html(video.chapters.length);
   _.sortBy(video.chapters, "time");
   for (const chapter of video.chapters) {
     if (!chapter.icon) {
@@ -2451,7 +2918,7 @@ function loadChapters(video) {
     }
     const chapLink = [
       `  <div id="divChapterRow-${chapter.id}" class="row g-0">`,
-      `    <div id="divChapterCol-${chapter.id}" class="col-sm-10dot5 d-inline-flex px-0">`,
+      `    <div id="divChapterCol-${chapter.id}" class="col-sm-10dot5 hstack px-0">`,
       `      <div id="divChapterText-${chapter.id}" class="list-group-item border-0 py-0 px-1 bg-transparent text-secondary pe-0 small"`,
       `        style="cursor:pointer;" onclick="seekToTime('${chapter.time}')">`,
       `      </div>`,
@@ -2472,7 +2939,7 @@ function loadChapters(video) {
     );
     if (chapter.notes !== "" && chapter.notes !== undefined) {
       $(`#divChapterCol-${chapter.id}`).append(
-        `<span class="bi bi-file-text text-warning mx-1"></span>`
+        `<span class="bi bi-file-text text-warning mx-1" data-bs-toggle="offcanvas" data-bs-target="#setChapter" onclick="editChapter(${video.id},${chapter.id})"></span>`
       );
     }
   }
@@ -2484,7 +2951,7 @@ function loadVideo(id) {
   // Set favorite
   const favIcon = document.querySelector("#divFavorite");
   if (userVideoData.favorites.includes(id)) {
-    if(favIcon.classList.contains("bi-heart")) {
+    if (favIcon.classList.contains("bi-heart")) {
       favIcon.classList.remove("bi-heart");
       favIcon.classList.add("bi-heart-fill");
     }
