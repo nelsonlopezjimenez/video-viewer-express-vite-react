@@ -35,14 +35,14 @@
       "extname": "webm",
       "size": 126209922,
       "length": "01:15:02",
-      "deprecated": false,
+      "deprecated": true,
       "date": "",
       "authors": [""],
       "needApps": false,
       "apps": [],
       "needModules": false,
       "modules": [],
-      "rating": 0,
+      "rating": "0",
       "chapters": [
         {
           "id": 1777344439920,
@@ -332,7 +332,14 @@
       "date": "",
       "authors": [""],
       "needApps": false,
-      "apps": [],
+      "apps": [
+        {
+          "id": 1780195238724,
+          "name": "vite",
+          "videoVersion": "",
+          "versionAvailable": false
+        }
+      ],
       "needModules": false,
       "modules": [],
       "rating": "4.5",
@@ -733,28 +740,552 @@
           "time": "04:30:52"
         },
         {
-          "id": 1777244925832,
-          "title": "Section 3-Lesson1: Section 3 Intro",
+          "id": 1780239287221,
+          "icon": "bi-bookmark-x",
+          "iconColor": "text-primary",
+          "title": "3-1: Section 3 Intro",
           "time": "04:33:02",
-          "icon": "bi-bookmark"
+          "notes": "This tutorial uses Claude... viewing the instruction is still helpful though. "
         },
         {
-          "id": 1777245480486,
-          "title": "Section3-Lesson52: API Sign Ups (AI)",
-          "time": "09:17:38",
-          "icon": "bi-bookmark"
+          "id": 1780239192911,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "3-2: Chef Claude: Header",
+          "time": "04:37:42"
         },
         {
-          "id": 1777246162974,
-          "title": "Section4-Lesson1: Section 4 Intro",
-          "time": "09:51:21",
-          "icon": "bi-bookmark"
+          "id": 1780239304705,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "3-52: API Sign Ups (AI)",
+          "time": "09:17:38"
         },
         {
-          "id": 1777246776989,
-          "title": "Section5-Lesson1: Tenzies Intro",
-          "time": "11:41:14",
-          "icon": "bi-bookmark"
+          "id": 1780239323506,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-1: Section 4 Intro",
+          "time": "09:51:21"
+        },
+        {
+          "id": 1780269875510,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-2:Meme Generator Starting Point",
+          "time": "09:54:02"
+        },
+        {
+          "id": 1780269996245,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-3: Meme Generator State",
+          "time": "09:56:30"
+        },
+        {
+          "id": 1780270152481,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-4: Meme Generator Controlled Components - part 1",
+          "time": "09:59:17"
+        },
+        {
+          "id": 1780270145360,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-5: Meme Generator Controlled Components - part 2",
+          "time": "10:05:16"
+        },
+        {
+          "id": 1780270200453,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-6: Meme Generator Planning data fetch",
+          "time": "10:11:00"
+        },
+        {
+          "id": 1780270331015,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-7: Functional programming in React",
+          "time": "10:13:09"
+        },
+        {
+          "id": 1780270423671,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-8: Fetching data in React",
+          "time": "10:18:04"
+        },
+        {
+          "id": 1780270468261,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-9: Intro to useEffect",
+          "time": "10:24:08"
+        },
+        {
+          "id": 1780270515191,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-10: useEffect() syntax and default behavior",
+          "time": "10:26:54"
+        },
+        {
+          "id": 1780270555261,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-11: useEffect() Dependencies array",
+          "time": "10:30:46"
+        },
+        {
+          "id": 1780270672685,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-12: useEffect empty dependencies array",
+          "time": "10:38:20"
+        },
+        {
+          "id": 1780270800496,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-13: useEffect quiz!",
+          "time": "10:40:59"
+        },
+        {
+          "id": 1780270775085,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-14: useEffect practice!",
+          "time": "10:46:01"
+        },
+        {
+          "id": 1780270845389,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-15: Meme Generator Fetch Memes",
+          "time": "10:50:45"
+        },
+        {
+          "id": 1780276717916,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-16: State and Effect practices",
+          "time": "10:58:24"
+        },
+        {
+          "id": 1780276816035,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-17: useEffect cleanup function",
+          "time": "11:06:44"
+        },
+        {
+          "id": 1780276879627,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-18: Meme Generator Get random meme",
+          "time": "11:15:04"
+        },
+        {
+          "id": 1780276916687,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-19: Sneak peak: refs",
+          "time": "11:19:46"
+        },
+        {
+          "id": 1780277005655,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-20: useEffect practice: scrollIntoView()",
+          "time": "11:29:49"
+        },
+        {
+          "id": 1780277075038,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-21: scrollIntoView() iFrame bug fix",
+          "time": "11:36:02"
+        },
+        {
+          "id": 1780277115812,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "4-22: Section 4 Outro",
+          "time": "11:39:28"
+        },
+        {
+          "id": 1780239340690,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-1: Tenzies Intro",
+          "time": "11:41:14"
+        },
+        {
+          "id": 1780239545726,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-2: Tenzies: Setup",
+          "time": "11:43:32"
+        },
+        {
+          "id": 1780239799248,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-3: Tenzies: Die component",
+          "time": "11:51:47"
+        },
+        {
+          "id": 1780277269902,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-4: Tenzies: Generate 10 random numbers",
+          "time": "11:59:28"
+        },
+        {
+          "id": 1780277352167,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-5: Tenzies: Map array to Die components",
+          "time": "12:05:10"
+        },
+        {
+          "id": 1780277402116,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-6: Tenzies: Roll dice button",
+          "time": "12:08:16"
+        },
+        {
+          "id": 1780277434089,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-7: Tenzies: Change dice to objects",
+          "time": "12:13:15"
+        },
+        {
+          "id": 1780277475610,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-8: Tenzies: Styling held dice",
+          "time": "12:17:52"
+        },
+        {
+          "id": 1780277648449,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-9: Tenzies: Hold dice - part 1",
+          "time": "12:21:15"
+        },
+        {
+          "id": 1780277701347,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-10: Tenzies: Hold dice - part 2",
+          "time": "12:28:00"
+        },
+        {
+          "id": 1780277762313,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-11: Tenzies: Hold dice - part 3",
+          "time": "12:32:42"
+        },
+        {
+          "id": 1780277828874,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-12: Tenzies: End game - part 1",
+          "time": "12:36:42"
+        },
+        {
+          "id": 1780277876749,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-13: Tenzies: End game - part 2",
+          "time": "12:43:02"
+        },
+        {
+          "id": 1780277945031,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-14: Tenzies: End game - part 3",
+          "time": "12:48:56"
+        },
+        {
+          "id": 1780277998563,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-15: Tenzies: Lazy State Initialization",
+          "time": "12:51:47"
+        },
+        {
+          "id": 1780278163823,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-16: Tenzies: New game",
+          "time": "12:55:10"
+        },
+        {
+          "id": 1780278140773,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-17: Tenzies: Accessibility Improvements",
+          "time": "12:58:18"
+        },
+        {
+          "id": 1780278271681,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-18: Tenzies: Accessibility Improvements - part 2",
+          "time": "13:02:26"
+        },
+        {
+          "id": 1780278257727,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-19: Tenzies Outro",
+          "time": "13:09:55"
+        },
+        {
+          "id": 1780278370945,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-1: Assembly Endgame Intro",
+          "time": "13:11:15"
+        },
+        {
+          "id": 1780278448734,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-2: Assembly Endgame Project Planning",
+          "time": "13:13:20"
+        },
+        {
+          "id": 1780278491997,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-3: Assembly Endgame Header Section",
+          "time": "13:18:41"
+        },
+        {
+          "id": 1780278555111,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-4: Assembly Endgame Status Section",
+          "time": "13:22:30"
+        },
+        {
+          "id": 1780278610683,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-5: Assembly Endgame Languages List",
+          "time": "13:26:10"
+        },
+        {
+          "id": 1780278657275,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-6: Assembly Endgame Word Display",
+          "time": "13:31:53"
+        },
+        {
+          "id": 1780278707487,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-7: Assembly Endgame Keyboard",
+          "time": "13:37:26"
+        },
+        {
+          "id": 1780278743504,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-8: Assembly Endgame  Save the guessed letters",
+          "time": "13:41:36"
+        },
+        {
+          "id": 1780278810404,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-9: Assembly Endgame Keyboard letter styles for guesses",
+          "time": "13:48:52"
+        },
+        {
+          "id": 1780279212977,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-10: Assembly Endgame Only display correctly guessed letters in word",
+          "time": "13:58:17"
+        },
+        {
+          "id": 1780279248179,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-11: Assembly Endgame Wrong guess count",
+          "time": "14:01:05"
+        },
+        {
+          "id": 1780279591587,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-12: Assembly Endgame Lost languages",
+          "time": "14:06:12"
+        },
+        {
+          "id": 1780279346474,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-13: Assembly Endgame isGameOver",
+          "time": "14:11:19"
+        },
+        {
+          "id": 1780279395929,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "5-14: Assembly Endgame Display won/lost status",
+          "time": "14:17:26"
+        },
+        {
+          "id": 1780279453955,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-15: Assembly Endgame Quick CSS alignment fix",
+          "time": "14:25:32"
+        },
+        {
+          "id": 1780279583952,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-16: Assembly Endgame Conditional rendering with a helper function",
+          "time": "14:28:11"
+        },
+        {
+          "id": 1780279659522,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-17: Assembly Endgame Backlog inventory",
+          "time": "14:31:11"
+        },
+        {
+          "id": 1780279694467,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-18: Assembly Endgame Farewell messages",
+          "time": "14:33:19"
+        },
+        {
+          "id": 1780279807070,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-19: Assembly Endgame Disable keyboard when the game is over",
+          "time": "14:44:03"
+        },
+        {
+          "id": 1780279899313,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-12: Assembly Endgame Make the game more a11y-friendly part 1",
+          "time": "14:45:39"
+        },
+        {
+          "id": 1780280029866,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-21: Assembly Endgame Make the game more a11y-friendly part 2",
+          "time": "14:53:25"
+        },
+        {
+          "id": 1780280112568,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-22: Assembly Endgame Choose random word",
+          "time": "14:57:20"
+        },
+        {
+          "id": 1780280194338,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-23: Assembly Endgame New game button resets the game",
+          "time": "15:00:53"
+        },
+        {
+          "id": 1780280245989,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-24: Assembly Endgame Display missed letters when lost",
+          "time": "15:03:08"
+        },
+        {
+          "id": 1780280328525,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-25: Assembly Endgame",
+          "time": "15:06:49"
+        },
+        {
+          "id": 1780280365488,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-26: Assembly Endgame Outro",
+          "time": "15:09:28"
+        },
+        {
+          "id": 1780280416891,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "6-27: Course Outro",
+          "time": "15:10:53"
+        },
+        {
+          "id": 1780280695450,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "Helpful React VS Code Extensions",
+          "time": "15:18:12"
+        },
+        {
+          "id": 1780280753002,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "Moving to VS Code",
+          "time": "15:19:51"
+        },
+        {
+          "id": 1780280798588,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "ES7 + React Snippets Extension",
+          "time": "15:23:03"
+        },
+        {
+          "id": 1780280842707,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "Import Extension",
+          "time": "15:27:24"
+        },
+        {
+          "id": 1780280918826,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "React Developer Tools Chrome Extension",
+          "time": "15:34:42"
+        },
+        {
+          "id": 1780280959674,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "React Component Tree",
+          "time": "15:38:09"
+        },
+        {
+          "id": 1780281144811,
+          "icon": "bi-bookmark",
+          "iconColor": "text-secondary",
+          "title": "ReacTree",
+          "time": "15:39:09",
+          "notes": "We should get this!"
         }
       ],
       "keywords": ["MongoDB", " Vite", " Mac"],
@@ -2075,6 +2606,6 @@
     "serverMongoDbVideos": {
       "mongo_uri": "mongodb://localhost:27017/videosDb"
     },
-    "app": { "showHiddenVideos": true, "showDeprecatedVideos": false }
+    "app": { "showHiddenVideos": true, "showDeprecatedVideos": true }
   }
 }
