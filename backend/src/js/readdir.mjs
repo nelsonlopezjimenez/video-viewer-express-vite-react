@@ -1,15 +1,10 @@
 import fs from "fs";
 import path from "path";
+import { setTimeout as setTimeoutPromise } from 'node:timers/promises';
 // import moment from "./moment.js";
 import crypto from 'crypto';
 
-//! NOT WORKING
-// function delay() {
-//   setTimeout(() => {
-//     console.log(`Delayed timestamp for 1 second.`);
-//   }, "1000");
-// }
-
+let timestamp;
 /**
  * Calculates the SHA256 hash of a file.
  *
@@ -27,9 +22,13 @@ function calculateSha256(filePath) {
   }
 }
 
+function createTimeStamp() {
+  timestamp = Date.now();
+}
+
 async function listFiles(directoryPath) {
   try {
-    const files = await fs.promises.readdir(directoryPath);
+    const files = await fs.promises.readdir(directoryPath, {recursive:true});
 
     const fileInfo = [];
 
@@ -38,37 +37,66 @@ async function listFiles(directoryPath) {
       const stats = await fs.promises.stat(filePath);
       //! delay();
       if (stats.isFile()) {
-        const timestamp = Date.now();
+        // const timestamp =  Date.now();
+        // const timestamp =  setTimeout(createTimeStamp(), 1000);
+        const ac = new AbortController();
+        const signal = ac.signal;
+
+        setTimeoutPromise(1000, createTimeStamp(), { signal })
+          .then(console.log)
+          .catch((err) => {
+            if (err.name === 'AbortError')
+              console.error('The timeout was aborted');
+          });
+
+        ac.abort();
         let filename=file;
-        if(filename.includes(`–`)) {
-          filename=filename.replaceAll(`–`, `-`)
-        }
-        if (filename.includes(`： `)) {
-          filename=filename.replaceAll(`： `, ` -`)
-        }
-        if (filename.includes(`’`)) {
-          filename=filename.replaceAll(`’`, `'`)
-        }
-        if (filename.includes(`｜`)) {
-          filename=filename.replaceAll(`｜`, `-`)
-        }
+        // if(filename.includes(`–`)) {
+        //   filename=filename.replaceAll(`–`, `-`)
+        // }
+        // if (filename.includes(`： `)) {
+        //   filename=filename.replaceAll(`： `, `-`)
+        // }
+        // if (filename.includes(`,`)) {
+        //   filename=filename.replaceAll(`,`, `-`)
+        // }
+        // if (filename.includes(`’`)) {
+        //   filename=filename.replaceAll(`’`, `'`)
+        // }
+        // if (filename.includes(`｜`)) {
+        //   filename=filename.replaceAll(`｜`, `-`)
+        // }
+        // if (filename.includes(`(`)) {
+        //   filename=filename.replaceAll(`(`, ``)
+        // }
+        // if (filename.includes(`)`)) {
+        //   filename=filename.replaceAll(`)`, ``)
+        // }
+        // if (filename.includes(`&`)) {
+        //   filename=filename.replaceAll(`&`, `and`)
+        // }
+        // if (filename.includes(` - `)) {
+        //   filename=filename.replaceAll(` - `, `-`)
+        // }
+        // if (filename.includes(` `)) {
+        //   filename=filename.replaceAll(` `, `-`)
+        // }
         fileInfo.push({
           id: timestamp,
           file: filename,
-          path: filePath,
-          size: stats.size,
-          extname: path.extname,
-          length: "00:00:00",
-          date: "",
           description: "",
+          path: filePath,
+          extname: path.extname,
+          size: stats.size,
+          length: "00:00:00",
+          deprecated: false,
+          date: "",
           authors: [],
           needApps: false,
           apps: [],
-          needModules: true,
+          needModules: false,
           modules: [],
           rating: 0,
-          notes: "",
-          showVideo: true,
           chapters: [
             {
               id:Date.now(),
@@ -77,7 +105,8 @@ async function listFiles(directoryPath) {
               icon: "bi-bookmark",
             },
           ],
-          keywords: ["javascript"],
+          keywords: [""],
+          notes: "",
         });
       }
     }
@@ -89,12 +118,12 @@ async function listFiles(directoryPath) {
 }
 
 async function main() {
-  const directoryPath = "C:\\Users\\Public\\Videos\\apps";
+  const directoryPath = "C:\\videos\\candidates";
   const fileList = await listFiles(directoryPath);
 
   if (fileList) {
     console.log(JSON.stringify(fileList, null, 2));
-    fs.writeFileSync('../data/apps-vids.json', JSON.stringify(fileList, null, 2));
+    fs.writeFileSync('../data/video-candidates.json', JSON.stringify(fileList, null, 2));
   }
 }
 

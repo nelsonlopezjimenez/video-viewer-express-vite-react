@@ -279,16 +279,21 @@ spanAddMod.addEventListener("click", function () {
   addAppMod(id, "mod");
 });
 selVideo.addEventListener("change", function () {
-  if (videoEl.currentSrc !== "" && !videoEl.paused) {
-    let src = videoEl.currentSrc
-      .slice(
-        videoEl.currentSrc.lastIndexOf("/") + 1,
-        videoEl.currentSrc.lastIndexOf(".")
-      )
-      .replaceAll("%20", " ");
-    let time = formatTime(videoEl.currentTime);
-    console.log(`Video ${src} stopped at: ${time}.`);
-  }
+  // if (videoEl.currentSrc !== "" && !videoEl.paused) {
+  //   let src = videoEl.currentSrc
+  //     .slice(
+  //       videoEl.currentSrc.lastIndexOf("/") + 1,
+  //       videoEl.currentSrc.lastIndexOf(".")
+  //     )
+  //     .replaceAll("%20", " ");
+  //   let time = formatTime(videoEl.currentTime);
+  //   console.log(`Video ${src} stopped at: ${time}.`);
+  //   let currentId = Number(videoEl.getAttribute('data-video-id'));
+  //   let currentIdx = _.findIndex(userVideoData.watched, {id: currentId});
+  //   userVideoData.watched[currentIdx].lastPlayedTime = time;
+  //   buildWatchedMenu();
+  // }
+  updateRecentlyWatched();
   const selectedOption = this.options[this.selectedIndex];
   const id = selectedOption.value;
   loadVideo(Number(id));
@@ -319,7 +324,7 @@ let initialVideosData = {
     {
       id: 1776975571854,
       file: "200 - Canvas Overview for Students-74677642.mp4",
-      path: "C:\\Videos\\apps\\200 - Canvas Overview for Students-74677642.mp4",
+      path: "C:\\Videos\\200 - Canvas Overview for Students-74677642.mp4",
       size: 53377870,
       length: "00:04:20",
       deprecated: false,
@@ -425,10 +430,59 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
         {
-          id: 1777470397038,
-          title: "Paused at last watched point.",
-          time: "00:31:21",
-          icon: "bi-pause-circle",
+          id: 1777911493622,
+          icon: "bi-bookmark",
+          title: "Arrow Functions",
+          time: "00:13:57",
+        },
+        {
+          id: 1777911556778,
+          icon: "bi-bookmark",
+          title: "Arrow Functions and this",
+          time: "00:18:15",
+        },
+        {
+          id: 1777911628825,
+          icon: "bi-bookmark",
+          title: "Array.map()",
+          time: "00:22:32",
+        },
+        {
+          id: 1777911675843,
+          icon: "bi-bookmark",
+          title: "Object Destructuring",
+          time: "00:26:10",
+        },
+        {
+          id: 1777911721745,
+          icon: "bi-bookmark",
+          title: "Spread Operator",
+          time: "00:28:41",
+        },
+        {
+          id: 1777911773476,
+          icon: "bi-bookmark",
+          title: "Classes",
+          time: "00:32:45",
+        },
+        {
+          id: 1780368420388,
+          icon: "bi-bookmark",
+          iconColor: "text-secondary",
+          title: "Inheritance",
+          time: "00:36:32",
+        },
+        {
+          id: 1777911825443,
+          icon: "bi-bookmark",
+          title: "Modules",
+          time: "00:40:37",
+        },
+        {
+          id: 1777911882353,
+          icon: "bi-bookmark",
+          title: "Named and Default Exports",
+          time: "00:44:50",
         },
       ],
       keywords: [
@@ -449,7 +503,7 @@ let initialVideosData = {
     {
       id: 1777567765513,
       file: "Github Tutorial _ In Depth Explanation on Git & Github (DevOps Tools) from Andrei Neagoie-6bjCvZEX52w.webm",
-      path: "C:\\Videos\\apps\\Github Tutorial _ In Depth Explanation on Git & Github (DevOps Tools) from Andrei Neagoie-6bjCvZEX52w.webm",
+      path: "C:\\Videos\\Github Tutorial _ In Depth Explanation on Git & Github (DevOps Tools) from Andrei Neagoie-6bjCvZEX52w.webm",
       size: 124901589,
       length: "00:38:10",
       deprecated: false,
@@ -613,7 +667,7 @@ let initialVideosData = {
     {
       id: 1776975571856,
       file: "Learn Git In 15 Minutes-USjZcfj8yxE.mp4",
-      path: "C:\\Videos\\apps\\Learn Git In 15 Minutes-USjZcfj8yxE.mp4",
+      path: "C:\\Videos\\Learn Git In 15 Minutes-USjZcfj8yxE.mp4",
       size: 60581257,
       length: "00:15:58",
       deprecated: false,
@@ -1000,12 +1054,6 @@ let initialVideosData = {
           iconColor: "text-secondary",
           title: "2-18: React can render arrays",
           time: "03:54:24",
-        },
-        {
-          id: 1777470445527,
-          title: "Paused at last watched point.",
-          time: "03:58:58",
-          icon: "bi-pause-circle",
         },
         {
           id: 1780193214487,
@@ -1617,18 +1665,18 @@ let initialVideosData = {
     {
       id: 1776975571858,
       file: "Learn Visual Studio Code in 7min (Official Beginner Tutorial)-B-s71n0dHUk.mp4",
-      path: "C:\\Videos\\apps\\Learn Visual Studio Code in 7min (Official Beginner Tutorial)-B-s71n0dHUk.mp4",
+      path: "C:\\Videos\\Learn Visual Studio Code in 7min (Official Beginner Tutorial)-B-s71n0dHUk.mp4",
       size: 25890287,
-      length: "00:00:00",
+      length: "00:07:16",
       deprecated: false,
       date: "",
       description: "",
-      authors: [],
+      authors: [""],
       needApps: false,
       apps: [],
-      needModules: true,
+      needModules: false,
       modules: [],
-      rating: 0,
+      rating: "0",
       notes: "",
       chapters: [
         {
@@ -1638,7 +1686,7 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
       ],
-      keywords: [],
+      keywords: [""],
       extname: "mp4",
     },
     {
@@ -2234,48 +2282,6 @@ let initialVideosData = {
       notes: "",
     },
     {
-      id: 1776019938348,
-      file: "Node.js Crash Course [32M1al-Y6Ag].webm",
-      description: "",
-      path: "C:\\Videos\\Node.js Crash Course [32M1al-Y6Ag].webm",
-      extname: "webm",
-      size: 174807865,
-      length: "01:30:07",
-      deprecated: false,
-      date: "2024",
-      authors: ["@traversymedia"],
-      needApps: true,
-      apps: [
-        {
-          id: 1776473364933,
-          name: "Node.js",
-          videoVersion: "20.12.2",
-          versionAvailable: false,
-          ourVersion: "24.4.1",
-          isCompatible: true,
-        },
-      ],
-      needModules: false,
-      modules: [],
-      rating: "0",
-      chapters: [
-        {
-          id: 1776127783370,
-          title: "Introduction",
-          time: "00:00:00",
-          icon: "bi-bookmark",
-        },
-        {
-          id: 1778880335120,
-          title: "Paused at last watched point.",
-          time: "00:00:56",
-          icon: "bi-pause-circle",
-        },
-      ],
-      keywords: ["node.js ", "javascript"],
-      notes: "",
-    },
-    {
       id: 1776019938349,
       file: "Node.js Crash Course [fBNz5xF-Kx4].webm",
       description: "",
@@ -2332,18 +2338,18 @@ let initialVideosData = {
     {
       id: 1776975571860,
       file: "Personalize VS Code with Themes-HOShAQzOy4Q.mp4",
-      path: "C:\\Videos\\apps\\Personalize VS Code with Themes-HOShAQzOy4Q.mp4",
+      path: "C:\\Videos\\Personalize VS Code with Themes-HOShAQzOy4Q.mp4",
       size: 6632248,
-      length: "00:00:00",
+      length: "00:01:42",
       deprecated: false,
       date: "",
       description: "",
-      authors: [],
+      authors: [""],
       needApps: false,
       apps: [],
-      needModules: true,
+      needModules: false,
       modules: [],
-      rating: 0,
+      rating: "0",
       notes: "",
       chapters: [
         {
@@ -2353,7 +2359,7 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
       ],
-      keywords: [],
+      keywords: [""],
       extname: "mp4",
     },
     {
@@ -2487,12 +2493,6 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
         {
-          id: 1777470592384,
-          title: "Paused at last watched point.",
-          time: "00:17:51",
-          icon: "bi-pause-circle",
-        },
-        {
           id: 1779041982815,
           icon: "bi-bookmark",
           iconColor: "text-secondary",
@@ -2520,12 +2520,6 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
         {
-          id: 1779055275599,
-          title: "Paused at last watched point.",
-          time: "00:23:57",
-          icon: "bi-pause-circle",
-        },
-        {
           id: 1779121029220,
           icon: "bi-bookmark",
           iconColor: "text-secondary",
@@ -2547,12 +2541,6 @@ let initialVideosData = {
           time: "00:33:13",
         },
         {
-          id: 1779121313346,
-          title: "Paused at last watched point.",
-          time: "00:36:51",
-          icon: "bi-pause-circle",
-        },
-        {
           id: 1780078990780,
           icon: "bi-bookmark",
           iconColor: "text-secondary",
@@ -2565,12 +2553,6 @@ let initialVideosData = {
           iconColor: "text-secondary",
           title: "Managing State",
           time: "00:44:43",
-        },
-        {
-          id: 1780079253123,
-          title: "Paused at last watched point.",
-          time: "00:49:19",
-          icon: "bi-pause-circle",
         },
         {
           id: 1780079293064,
@@ -2796,7 +2778,7 @@ let initialVideosData = {
     {
       id: 1776975571862,
       file: "Using Git with Visual Studio Code (Official Beginner Tutorial)-i_23KUAEtUM.mp4",
-      path: "C:\\Videos\\apps\\Using Git with Visual Studio Code (Official Beginner Tutorial)-i_23KUAEtUM.mp4",
+      path: "C:\\Videos\\Using Git with Visual Studio Code (Official Beginner Tutorial)-i_23KUAEtUM.mp4",
       size: 25014640,
       length: "00:06:55",
       deprecated: false,
@@ -2823,18 +2805,18 @@ let initialVideosData = {
     {
       id: 1776975571864,
       file: "VS Code - Debugging-6cOsxaNC06c.mp4",
-      path: "C:\\Videos\\apps\\VS Code - Debugging-6cOsxaNC06c.mp4",
+      path: "C:\\Videos\\VS Code - Debugging-6cOsxaNC06c.mp4",
       size: 16438500,
-      length: "00:00:00",
+      length: "00:06:09",
       deprecated: false,
       date: "",
       description: "",
-      authors: [],
+      authors: [""],
       needApps: false,
       apps: [],
-      needModules: true,
+      needModules: false,
       modules: [],
-      rating: 0,
+      rating: "0",
       notes: "",
       chapters: [
         {
@@ -2844,7 +2826,7 @@ let initialVideosData = {
           icon: "bi-bookmark",
         },
       ],
-      keywords: [],
+      keywords: [""],
       extname: "mp4",
     },
     {
@@ -3052,11 +3034,11 @@ function addVideo2Watched() {
   } else if (len === maxWatched) {
     userVideoData.watched.shift();
   }
-  const idx = _.indexOf(userVideoData.watched, id);
+  const idx = _.findIndex(userVideoData.watched, {id: id});
   if (idx !== -1) {
     userVideoData.watched.splice(idx, 1);
   }
-  userVideoData.watched.push(id);
+  userVideoData.watched.push({id: id});
 
   LocalStorageMod({
     name: "userVideoData",
@@ -3112,15 +3094,18 @@ function buildWatchedMenu() {
     `<li><div class="dropdown-header py-1 small">Recently Watched</div></li>`
   );
   for (let i = watched.length - 1; i >= 0; i--) {
-    const video = getVideoData(Number(watched[i]));
+    const video = getVideoData(watched[i].id);
     const title = filenameTitle(video.file);
     const html = [
-      `<li id="liRecentlyWatched-${video.id}" class="d-inline-flex" data-rw-name="${title}" data-rw-id="${video.id}">`,
-      `  <a class="dropdown-item py-0 small bi bi-eye me-1" href="#" onclick="loadVideo( {video.id})"> ${title}</a>`,
-      `  <span class="bi bi-x-circle text-danger small me-1" onclick="deleteWatchedItems('item', ${video.id})"></span>`,
+      `<li id="liRecentlyWatched-${video.id}" class="hstack" data-rw-name="${title}" data-rw-id="${video.id}">`,
+      `  <a class="dropdown-item py-0 small bi bi-eye me-1" href="#" onclick="loadVideo(${video.id})"> ${title}</a>`,
       `</li>`,
     ].join("");
     $(`#ulRecentlyWatched`).append(html);
+    if (watched[i].lastPlayedTime !== undefined || watched[i].lastPlayedTime === ""){
+      $(`#liRecentlyWatched-${video.id}`).append(`  <span id="spanLastViewed-${video.id}" class="text-info small me-1 pointer fst-italic me-2">${watched[i].lastPlayedTime}</span>`);
+    }
+    $(`#liRecentlyWatched-${video.id}`).append(`  <span class="bi bi-x-circle text-danger small me-1 pointer" onclick="deleteWatchedItems('item', ${video.id})"></span>`);
   }
   $(`#ulRecentlyWatched`).append(
     `<li><span><hr class="dropdown-divider my-1"></li>`
@@ -3130,12 +3115,6 @@ function buildWatchedMenu() {
     `  <div class="dropdown-header py-1 small">Reset Watched List</div>`,
     `</li>`,
     `<li id="li-recycleRecentAll" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-recycle ms-3" onclick="deleteWatchedItems('list', 0)" href="#"> Recycle All</a></li>`,
-    // `<li id="li-deleteRecentFirst1" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-circle ms-3" onclick="deleteWatchedItems('first',1)" href="#"> Delete First item in Recently Watched List</a></li>`,
-    // `<li id="li-deleteRecentFirst2" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-circle ms-3" onclick="deleteWatchedItems('first',2)" href="#"> Delete First 2 items in Recently Watched List</a></li>`,
-    // `<li id="li-deleteRecentFirst5" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-circle ms-3" onclick="deleteWatchedItems('first',5)" href="#"> Delete First 5 items in Recently Watched List</a></li>`,
-    // `<li id="li-deleteRecentLast1" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-1-square ms-3" onclick="deleteWatchedItems('last',1)" href="#"> Delete Last item in Recently Watched List</a></li>`,
-    // `<li id="li-deleteRecentLast2" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-2-square ms-3" onclick="deleteWatchedItems('last',2)" href="#"> Delete Last 2 items in Recently Watched List</a></li>`,
-    // `<li id="li-deleteRecentLast5" data-dropdown-name="Vite"><a class="dropdown-item py-0 small bi bi-5-square ms-3" onclick="deleteWatchedItems('last',5)" href="#"> Delete Last 5 items in Recently Watched List</a></li>`,
   ].join("");
   $(`#ulRecentlyWatched`).append(resetDeleteHtml);
 }
@@ -3173,19 +3152,8 @@ function deleteWatchedItems(op, id) {
   if (op === "list") {
     userVideoData.watched = [];
   } else if (op === "item") {
-    // console.log(`${op}: ${id}`);
-    _.pull(userVideoData.watched, id);
+     _.pullAt(userVideoData.watched, [_.findIndex(userVideoData.watched, {id: id})]);
   }
-  //  else if (op === "first") {
-  //   for (let i = 0; i < range; i++) {
-  //     userVideoData.watched.pop();
-  //   }
-  // } else if (op === "last") {
-  //   for (let i = 0; i < range; i++) {
-  //     userVideoData.watched.shift();
-  //   }
-  // }
-  // console.log(userVideoData.watched);
   LocalStorageMod({
     name: "userVideoData",
     action: "set",
@@ -3381,6 +3349,10 @@ function findVideoWords(video, str) {
   }
   return result;
 }
+function formatDecimalTime(time) {;
+  let timeArr=time.split(":")
+  return timeArr[0]*3600 + ((timeArr[1] % 3600) * 60) + timeArr[2] % 60;
+}
 function formatTime(timestamp) {
   const seconds = Math.floor(timestamp);
   const milliseconds = Math.round((timestamp - seconds) * 1000); // Get milliseconds to handle fractional seconds
@@ -3413,7 +3385,6 @@ function getVideoData(id) {
 function loadChapters(video) {
   $("#divVideoChapters").empty();
   let chapIcon, chapIconColor;
-  // const chaptersCount = video.chapters.length;
   $("#spanChaptersCount").html(video.chapters.length);
   _.sortBy(video.chapters, "time");
   for (const chapter of video.chapters) {
@@ -3509,6 +3480,10 @@ function loadVideo(id) {
   $("#sourceVideo").attr("src", src).attr("type", `video/${video.extname}`);
   $("#video").attr("data-video-id", id);
   document.getElementById("video").load();
+  let idx = _.findIndex(userVideoData.watched, {id: id});
+  if(_.has(userVideoData.watched[idx],"lastPlayedTime") && userVideoData.watched[idx].lastPlayedTime !== undefined){
+    document.getElementById("video").currentTime = formatDecimalTime(userVideoData.watched[_.findIndex(userVideoData.watched, {id: id})].lastPlayedTime);
+  }
   document.getElementById("video").playbackRate = inpPlaybackRate.value;
   loadChapters(video);
 }
@@ -3867,6 +3842,22 @@ function updateVideo2VideosData(video) {
   videosData.current[idx] = video;
   LocalStorageMod({ name: "videos", action: "set", data: videosData });
 }
+function updateRecentlyWatched() {
+  if (videoEl.currentSrc !== "" && !videoEl.paused) {
+    let src = videoEl.currentSrc
+      .slice(
+        videoEl.currentSrc.lastIndexOf("/") + 1,
+        videoEl.currentSrc.lastIndexOf(".")
+      )
+      .replaceAll("%20", " ");
+    let time = formatTime(videoEl.currentTime);
+    console.log(`Video ${src} stopped at: ${time}.`);
+    let currentId = Number(videoEl.getAttribute('data-video-id'));
+    let currentIdx = _.findIndex(userVideoData.watched, {id: currentId});
+    userVideoData.watched[currentIdx].lastPlayedTime = time;
+    buildWatchedMenu();
+  }
+}
 function init() {
   videosData = LocalStorageMod({
     name: "videos",
@@ -3913,11 +3904,23 @@ videoEl.addEventListener("play", () => {
 //   console.log(`Video ${src} started playing. Current time: ${currentTime}`);
 // });
 
-// videoEl.addEventListener('ended', () => {
-//   currentTime = formatTime(videoEl.currentTime);
-//   const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
-//   console.log(`Video ${src} ended. Current time: ${currentTime}`);
-// });
+videoEl.addEventListener('ended', () => {
+  currentTime = formatTime(videoEl.currentTime);
+  const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+  console.log(`Video ${src} ended. Current time: ${currentTime}`);
+});
+
+videoEl.addEventListener('change', () => {
+  currentTime = formatTime(videoEl.currentTime);
+  const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+  console.log(`Video ${src} ended. Current time: ${currentTime}`);
+});
+
+videoEl.addEventListener('stop', () => {
+  currentTime = formatTime(videoEl.currentTime);
+  const src = videoEl.currentSrc.slice(videoEl.currentSrc.lastIndexOf('/')+1, videoEl.currentSrc.lastIndexOf('.')).replaceAll('%20', ' ');
+  console.log(`Video ${src} ended. Current time: ${currentTime}`);
+});
 
 // videoEl.addEventListener('volumechange', () => {
 //   currentTime = formatTime(videoEl.currentTime);

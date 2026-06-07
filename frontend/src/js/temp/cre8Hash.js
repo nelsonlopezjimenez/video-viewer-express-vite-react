@@ -21,4 +21,4 @@ function calculateSha256(filePath) {
   }
 }
 
-calculateSha256("C:\\Users\\Public\\Videos\\2026\\Data Structure and Algorithm Patterns for LeetCode Interviews - Tutorial [Z_c4byLrNBU].webm");
+calculateSha256("C:\\Videos\\Data Structure and Algorithm Patterns for LeetCode Interviews - Tutorial [Z_c4byLrNBU].webm");
