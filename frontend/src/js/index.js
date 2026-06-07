@@ -3855,6 +3855,7 @@ function updateRecentlyWatched() {
     let currentId = Number(videoEl.getAttribute('data-video-id'));
     let currentIdx = _.findIndex(userVideoData.watched, {id: currentId});
     userVideoData.watched[currentIdx].lastPlayedTime = time;
+    LocalStorageMod({ name: "userVideoData", action: "set", data: userVideoData });
     buildWatchedMenu();
   }
 }
