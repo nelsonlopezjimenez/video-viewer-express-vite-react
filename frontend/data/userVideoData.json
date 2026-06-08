@@ -1,13 +1,15 @@
 {
   "chapters": [],
-  "favorites": [1776019938337, 1776019938350, 1776019938345, 1776019938343],
-  "settings": { "playbackRate": "1" },
-  "user": { "lastName": "", "firstName": "", "logonAcct": "" },
-  "watched": [
-    { "id": 1777567765513 },
-    { "id": 1776019938343 }
+  "favorites": [1776019938337, 1776019938345],
+  "history": [
+    {
+      "id": 1776019938337,
+      "lastPlayedTime": "00:44:59",
+      "duration": "00:50:04",
+      "dateTime": 1780859615087
+    }
   ],
-  "history":[
-    { "id": 1777567765513, "lastPlayedTime": "00:23:01" }
-  ]
+  "settings": { "playbackRate": 1 },
+  "user": { "lastName": "", "firstName": "", "logonAcct": "" },
+  "watched": [{ "id": 1776019938337 }]
 }
