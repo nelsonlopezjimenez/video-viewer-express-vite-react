@@ -1,13 +1,16 @@
 import mongoose from "mongoose";
 import fs from 'fs';
-// import path from 'path';
+import path from 'path';
+import { fileURLToPath } from 'url';
 import Video from '../models/video.js';
-// import dotenv from 'dotenv';
+
+// Resolve the data file path relative to this script's location,
+// regardless of which directory the script is run from.
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const dataPath = path.join(__dirname, '../data/videosData.json');
 
 // Connect to MongoDB
 try {
-  // mongoose.connect('mongodb://192.168.1.29:3010/videosMasterDb'); 
-  // mongoose.connect('mongodb://localHost:27017/videosMasterDb'); 
   mongoose.connect('mongodb://localhost:27017/videosLocalDb');
   console.log("Connected to MongoDB");
 } catch (error) {
@@ -15,18 +18,17 @@ try {
 }
 
 // Load the video data from the JSON file
-const videosData = JSON.parse(fs.readFileSync('../data/videosData.json', 'utf8'));
+const videosData = JSON.parse(fs.readFileSync(dataPath, 'utf8'));
 
 // Function to insert data into the database
 async function populateDatabase(data) {
   try {
-    // Create an instance of the Video model
-    // const Video = require('../models/video.js'); // Assuming your video.js file is in the same directory
-    const VideoModel = Video; // Assuming your video.js file is in the same directory
+    // Clear existing documents so re-runs don't hit duplicate-key errors
+    await Video.deleteMany({});
+    console.log("Cleared existing videos collection.");
 
-    // Iterate through the data and insert each video
     for (const video of data.current) {
-      const newVideo = new VideoModel(video);
+      const newVideo = new Video(video);
       await newVideo.save();
       console.log(`Inserted video: ${video.file}`);
     }

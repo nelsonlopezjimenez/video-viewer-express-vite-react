@@ -3,16 +3,13 @@ import Video from "../models/video.js";
 const getAllVideos = async (_req, res) => {
   try {
     const allVideos = await Video.find({});
-    if (allVideos?.length > 0) {
-      return res.status(200).json({
-        success: true,
-        message: `${allVideos.length} videos found`,
-        data: allVideos,
-      });
-    }
-    return res.status(404).json({
-      success: false,
-      message: "No videos found in collection",
+    // Always return 200 — an empty array is a valid response, not an error.
+    // Returning 404 here caused Axios to throw on the frontend when the DB
+    // was empty (e.g. before seeding).
+    return res.status(200).json({
+      success: true,
+      message: `${allVideos.length} videos found`,
+      data: allVideos,
     });
   } catch (error) {
     console.error(error);

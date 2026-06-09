@@ -25,7 +25,7 @@ const VideoSchema = new mongoose.Schema(
 
     file: { type: String, required: true },
     path: { type: String, required: true },
-    extname: { type: String, required: true },
+    extname: { type: String, default: "" },
     size: { type: Number, required: true },
     length: { type: String, default: "00:00:00" },
 

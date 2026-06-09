@@ -40,7 +40,9 @@ const DEFAULT_USER_DATA = {
   favorites: [],
   history:   [],
   watched:   [],
-  settings:  { playbackRate: 1, showDeprecatedVideos: false, bookmarkView: "all" },
+  // showDeprecatedVideos defaults to true so all videos are visible on first load,
+  // matching the original app behaviour where most seed data is marked deprecated.
+  settings:  { playbackRate: 1, showDeprecatedVideos: true, bookmarkView: "all" },
 };
 const MAX_WATCHED = 15;
 

@@ -24,7 +24,7 @@ const UserDataSchema = new mongoose.Schema(
 
     settings: {
       playbackRate: { type: Number, default: 1 },
-      showDeprecatedVideos: { type: Boolean, default: false },
+      showDeprecatedVideos: { type: Boolean, default: true },
       bookmarkView: { type: String, default: "all" },
     },
   },
