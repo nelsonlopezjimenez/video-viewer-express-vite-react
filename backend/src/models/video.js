@@ -1,108 +1,51 @@
 import mongoose from "mongoose";
 
+// Sub-schema for apps/modules (tools required to follow along with the video)
+const AppModSchema = new mongoose.Schema({
+  id: { type: Number, required: true },
+  name: { type: String, required: true },
+  videoVersion: { type: String, default: "" },
+  versionAvailable: { type: Boolean, default: false },
+}, { _id: false });
+
+// Sub-schema for chapters (bookmarks inside the video)
+const ChapterSchema = new mongoose.Schema({
+  id: { type: Number, required: true },
+  title: { type: String, required: true },
+  time: { type: String, default: "00:00:00" },
+  icon: { type: String, default: "bi-bookmark" },
+  iconColor: { type: String, default: "text-secondary" },
+  notes: { type: String, default: "" },
+}, { _id: false });
+
 const VideoSchema = new mongoose.Schema(
   {
-    id: {
-      type: Date,
-      default: Date.now(),
-      required: true,
-    },
-    apps: {
-      type: Array,
-      default:[],
-      required: true,
-    },
-    authors: {
-      type: Array,
-      default:[],
-      required: true,
-    },
-    chapters: {
-      type: Array,
-      default:[
-        {
-          id: {
-            type: Date,
-            required: true,
-            default: Date.now(),
-            icon: "bi-bookmark",
-          }
+    // Numeric timestamp used as the legacy id across the frontend
+    id: { type: Number, required: true, unique: true },
 
-        }
-      ],
-      required: true,
-    },
-    date: {
-      type: String,
-      default: "unknown",
-      required: false,
-    },
-    description: {
-      type: String,
-      default: "",
-      required: false,
-    },
-    extname: {
-      type: String,
-      required: true,
-    },
-    file: {
-      type: String,
-      required: true,
-    },
-    id: {
-      type: Date,
-      default: Date.now(),
-      required: true,
-    },
-    deprecated: {
-      type: Boolean,
-      default: true,
-      required: true,
-    },
-    keywords: {
-      type: Array,
-      required: true,
-    },
-    length: {
-      type: String,
-      default: "00:00:00",
-      required: true,
-    },
-    modules: {
-      type: Array,
-      default:[],
-      required: true,
-    },
-    needApps: {
-      type: Boolean,
-      default: false,
-      required: true,
-    },
-    needModules: {
-      type: Boolean,
-      default: false,
-      required: false,
-    },
-    notes:{
-      type: String,
-      required: false,
-    },
-    path: {
-      type: String,
-      required: true,
-    },
-    rating: {
-      type: Number,
-      default: 0,
-      required: true,
-    },
-    size: {
-      type: Number,
-      required: true,
-    },
+    file: { type: String, required: true },
+    path: { type: String, required: true },
+    extname: { type: String, required: true },
+    size: { type: Number, required: true },
+    length: { type: String, default: "00:00:00" },
+
+    deprecated: { type: Boolean, default: true },
+    date: { type: String, default: "unknown" },
+    description: { type: String, default: "" },
+    rating: { type: Number, default: 0 },
+    notes: { type: String, default: "" },
+
+    authors: { type: [String], default: [] },
+    keywords: { type: [String], default: [] },
+
+    apps: { type: [AppModSchema], default: [] },
+    modules: { type: [AppModSchema], default: [] },
+    needApps: { type: Boolean, default: false },
+    needModules: { type: Boolean, default: false },
+
+    chapters: { type: [ChapterSchema], default: [] },
   },
-  { timestamps: true } // createdAt, updatedAt
+  { timestamps: true }
 );
 
 const Video = mongoose.model("Video", VideoSchema);
