@@ -41,6 +41,51 @@ All notable changes to this project are documented here.
 
 ---
 
+## [2.0.1] — 2026-06-09  `feature/mongodb-react-refactor`
+
+Five bugs were discovered and fixed during end-to-end integration testing.
+
+### Fixed
+
+- **`backend/src/controllers/videoController.js` — HTTP 404 on empty database**
+  `getAllVideos` returned a 404 response when no videos existed in the collection. Axios
+  treats any non-2xx status as an error, so the frontend's initial data-load threw an
+  exception and showed "Failed to load data" on every fresh install. Fixed by always
+  returning HTTP 200 with `data: []`; an empty catalog is valid, not an error.
+
+- **`backend/src/js/populateDb.mjs` — `ENOENT: data/videosData.json` crash**
+  The seed script used a relative path (`'../data/videosData.json'`) that resolves from
+  the process's current working directory, not the script's location. Running the script
+  from any directory other than `backend/src/js/` crashed immediately. Fixed using
+  `path.dirname(fileURLToPath(import.meta.url))` to build an absolute path from the
+  script file's own location — the standard ESM replacement for CommonJS `__dirname`.
+
+- **`backend/src/js/populateDb.mjs` — `E11000 duplicate key` error on re-seed**
+  Re-running the seed script attempted to insert documents whose `id` field already
+  existed (unique index). Fixed by adding `await Video.deleteMany({})` before the insert
+  loop so every run starts from a clean state.
+
+- **`frontend/src/App.jsx` + `backend/src/models/userData.js` — dropdown showing only 4 of 27 videos**
+  `settings.showDeprecatedVideos` defaulted to `false` in the new code, hiding 23 of 27
+  seeded videos (which are marked `deprecated: true`). The original app defaulted this to
+  `true`. Fixed the default in both `App.jsx` and the `UserData` Mongoose schema. The
+  existing `"default"` user document in MongoDB was also patched via
+  `PUT /api/userdata/default` to correct the stored value.
+
+### Added
+
+- **`backend/src/js/syncFiles.mjs`** — Utility script that scans `C:/videos` (or any
+  directory passed as a CLI argument), matches files to `Video` documents by filename
+  stem (ignoring extension), and updates `path`, `file`, `extname`, and `size` in
+  MongoDB. Solves the root cause of **Bug 5**: seeded documents had stale paths pointing
+  to the old video location (`C:\Users\Public\Videos\2026\`) and the wrong file extension
+  (`.webm` in DB, `.mp4` on disk). Run any time new video files are added to `C:\videos\`:
+  ```bash
+  node backend/src/js/syncFiles.mjs
+  ```
+
+---
+
 ## [1.x] — Pre-refactor (main branch)
 
 - Vanilla JavaScript frontend with localStorage persistence
